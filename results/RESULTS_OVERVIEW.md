@@ -20,7 +20,7 @@ This page summarizes the completed exploratory analyses using values already pre
 
 The IFN score has lower core-versus-extended agreement than the other two programs, suggesting greater sensitivity to gene-set composition in this dataset. These correlations assess score agreement, not biological validity.
 
-Source: [core_full_agreement.csv](../tables/gene_program_score_robustness/core_full_agreement.csv).
+Source: [core_full_agreement.csv](tables/gene_program_score_robustness/core_full_agreement.csv).
 
 ## 2. Cell-level co-organization
 
@@ -34,7 +34,7 @@ Source: [core_full_agreement.csv](../tables/gene_program_score_robustness/core_f
 
 The off-diagonal correlations are weak and close to zero. The result should not be interpreted as evidence that the programs never coexist in individual cells; rather, these scores show little monotonic co-variation across the analyzed cells.
 
-Source: [sample_score_correlations_all.csv](../tables/gene_program_score_robustness/sample_score_correlations_all.csv) and the existing cell-level correlation figure.
+Source: [sample_score_correlations_all.csv](tables/gene_program_score_robustness/sample_score_correlations_all.csv) and the existing cell-level correlation figure.
 
 ## 3. Temporal associations
 
@@ -48,7 +48,7 @@ Source: [sample_score_correlations_all.csv](../tables/gene_program_score_robustn
 
 Extended-signature correlations with time were AT1 **0.811** (all samples) and **0.739** (≥20 cells); IFN **−0.114** and **−0.141**; remodeling **0.278** and **0.322**, respectively. The 20-cell threshold is a descriptive reliability flag, not a biological cutoff. These correlations are not inferential tests and do not establish temporal causality or cell-state transitions.
 
-Source: [exploratory_time_associations.csv](../tables/temporal_pattern_analysis/exploratory_time_associations.csv).
+Source: [exploratory_time_associations.csv](tables/temporal_pattern_analysis/exploratory_time_associations.csv).
 
 ## 4. Human IPF contextual analysis
 
@@ -64,7 +64,7 @@ Primary comparison: Vanderbilt IPF versus Vanderbilt Control, **7 samples per gr
 
 The sample-level distributions are heterogeneous; these medians are not evidence of statistically significant group differences. This analysis is cross-species context, not validation of mouse ADI identity or cell fate.
 
-Source: [GSE135893_D21K_scoring.txt](../../reports/GSE135893_D21K_scoring.txt).
+Source: [GSE135893_D21K_scoring.txt](reports/GSE135893_D21K_scoring.txt).
 
 ## Interpretation boundaries
 
