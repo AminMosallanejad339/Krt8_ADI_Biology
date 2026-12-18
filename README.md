@@ -4,6 +4,9 @@
 
 ---
 
+**Last updated:** 18 December 2026  
+**Phase:** II — exploratory biological analysis
+
 ## Project overview
 
 This project investigates the transcriptional heterogeneity of Krt8⁺ alveolar differentiation intermediate (ADI) cells during lung injury and repair. It focuses on three expression-based program domains:
@@ -20,7 +23,7 @@ The project treats these programs as separately measured transcriptional feature
 
 > **📄 Full report:** This README provides a summary. The complete integrated research report — including full methods, sensitivity analyses, the status of proposed analyses, and detailed limitations — is available at [`docs/FINAL_INTEGRATED_RESEARCH_REPORT.md`](docs/FINAL_INTEGRATED_RESEARCH_REPORT.md).
 >
-> **⚠️ Known limitations:** Open methodological questions and known limitations are tracked in [Issue #1]([ISSUE_LINK]).
+> **Known limitations:** Open methodological questions, analysis decisions, and unresolved constraints are documented in [`docs/decision_log.md`](docs/decision_log.md), [`docs/methods.md`](docs/methods.md), and the limitations section of the [full report](docs/FINAL_INTEGRATED_RESEARCH_REPORT.md). No GitHub Issue #1 is currently available in this repository; this README therefore does not link to a placeholder issue.
 
 ## Research framework
 
@@ -80,7 +83,7 @@ Predefined core and extended gene sets were scored separately. ADI identity-asso
 
 ## Selected results and figures
 
-The five redesigned figures below are generated from the analysis outputs in this repository; they are not illustrative or simulated data. The primary cell-level score table contains **2,388 Krt8⁺ ADI cells**, and the sample-level score table contains **31 sample summaries**. Figure links below point to the PNG files committed under `results/figures/`.
+The five redesigned figures below are generated from the analysis outputs in this repository; they are not illustrative or simulated data. The primary cell-level score table contains **2,388 Krt8⁺ ADI cells**, and the sample-level score table contains **31 sample summaries**. All five PNG files have been verified at the paths shown under `results/figures/`.
 
 Principal source tables:
 
@@ -141,11 +144,11 @@ Primary scoring parameters:
 - Normalization target: 10,000 counts per cell
 - Control genes: 50
 - Expression bins: 25
-- Random seed: **`[SEED]`** for the primary mouse analysis (see *Reproducibility note* below)
+- Random seed: **`42`** for the primary mouse analysis, as specified by `SEED = 42` in [`scripts/score_adi_gene_programs.py`](scripts/score_adi_gene_programs.py)
 
 Core and extended signatures were analyzed separately to assess sensitivity to gene-set composition.
 
-**Reproducibility note on scoring seed:** earlier drafts of the methods documentation referred to `random_state = 42`, whereas later documentation referred to `42026`. The value used by the executed mouse scoring script is **`[SEED]`**, and this README reflects that executed value. Any earlier documentation stating a different value should be treated as superseded.
+**Reproducibility note on scoring seed:** the primary mouse scoring script currently committed in this repository (`scripts/score_adi_gene_programs.py`) explicitly sets `SEED = 42` and passes it as `random_state` to `scanpy.tl.score_genes`. The primary mouse methods section in the full report also specifies `random_state = 42`. Therefore, **42 is the documented seed for the repository's primary mouse scoring workflow**. The value `42026` is used in other analyses (including the human scoring and reporter-dataset subsampling) and must not be substituted for the mouse scoring seed. This confirms the committed script's setting; exact provenance of any previously generated output should still be tied to the run log or regenerated from this script.
 
 ## Main exploratory findings
 
