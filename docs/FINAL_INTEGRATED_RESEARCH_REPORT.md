@@ -1,4 +1,4 @@
-# Biology of Krt8⁺ Alveolar Differentiation Intermediate States Following Lung Injury
+# Molecular Program Characterization of Krt8⁺ Alveolar Differentiation Intermediate Cells During Lung Injury and Repair
 
 ## Organization and Temporal Dynamics of AT1 Differentiation-Associated, Interferon-Associated, and Maladaptive Remodeling-Associated Transcriptional Programs
 
@@ -36,7 +36,7 @@ In the human GSE135893 dataset, the primary Vanderbilt comparison included seven
 
 ### Conclusion
 
-The results support a heterogeneous and multidimensional transcriptional organization of Krt8⁺ ADI-associated states rather than a single uniform transcriptional trajectory. AT1 differentiation-associated, interferon-associated, and remodeling-associated programs exhibit distinct patterns across the examined datasets. The human analysis provides exploratory evidence of program-level similarities and differences in pulmonary fibrosis, but does not establish equivalent cell identity, cell fate, or causal mechanisms across species. Confirmation will require clearly established biological replication and appropriately designed sample-level statistical analyses.
+The results support a heterogeneous and multidimensional transcriptional organization of Krt8⁺ ADI-associated states rather than a single uniform transcriptional trajectory. AT1 differentiation-associated, interferon-associated, and remodeling-associated programs exhibit distinct patterns across the examined datasets. The human analysis is strictly contextual and descriptive: it compares selected epithelial gene-program scores in Vanderbilt IPF and control samples, without inferential testing or direct identification of human Krt8⁺ ADI-equivalent cells. It does not establish equivalent cell identity, cell fate, or causal mechanisms across species. Confirmation will require clearly established biological replication and appropriately designed sample-level statistical analyses.
 
 ---
 
@@ -221,12 +221,14 @@ EGFP was detected in 369 cells, representing approximately 3.11% of the dataset.
 
 Only seven cells were both EGFP-positive and Sprr1a-positive.
 
+**Given only seven double-positive cells in the analyzed expression matrix, this dataset cannot validate the Sprr1a-reporter relationship to the ADI compartment in this analysis.** The original reporter study provides important biological context, but the present matrix-level detection results are too sparse to independently confirm that relationship. Here, GSE311198 is reported as a technical observation about reporter detection and sequencing depth, not as independent validation of the full Krt8⁺ ADI compartment.
+
 EGFP-positive cells had substantially higher median library size than EGFP-negative cells:
 
 - EGFP-positive median counts: 12,852
 - EGFP-negative median counts: 2,224
 
-A depth-matched descriptive comparison was conducted using repeated subsampling. The target was 2,000 cells per group, with 20 repetitions and random seed 42026.
+A depth-matched descriptive comparison was conducted using repeated subsampling. The target was 2,000 cells per group, with 20 repetitions and random seed 42026. Replicate-level numerical results are not presented in this report; therefore, no claim is made that subsampling did or did not change the interpretation.
 
 This analysis was used to evaluate feasibility and descriptive gene-detection patterns, not to perform differential-expression testing or establish independent biological replication.
 
@@ -335,7 +337,7 @@ These limitations were considered in interpreting temporal patterns.
 
 ## 3.2 Robustness of transcriptional program definitions
 
-The relationship between core and extended gene-program scores differed across the three programs.
+The relationship between core and extended gene-program scores differed across the three programs. These are **within-program** comparisons (core versus extended definitions of the same program), not correlations between different biological programs.
 
 | Program | Spearman correlation between core and extended scores |
 |---|---:|
@@ -343,7 +345,7 @@ The relationship between core and extended gene-program scores differed across t
 | Interferon-associated | 0.514 |
 | Remodeling-associated | 0.951 |
 
-The remodeling-associated program showed the strongest agreement between its core and extended definitions.
+The remodeling-associated program showed the strongest within-program agreement between its core and extended definitions (ρ = 0.951). This should not be confused with the much weaker **cross-program** association between AT1 core and remodeling core scores (ρ = 0.074), which asks a different question: whether two distinct programs covary across cells.
 
 The AT1-associated program showed substantial but lower agreement.
 
@@ -369,10 +371,10 @@ For numeric injury time, 29 samples were available.
 
 The Spearman correlations between time and sample-level median scores were:
 
-| Program | Core score, all eligible samples | Core score, samples with at least 20 ADI cells | Extended score, all eligible samples | Extended score, samples with at least 20 ADI cells |
+| Program | Core, all samples | Core, ≥20 ADI cells | Extended, all samples | Extended, ≥20 ADI cells |
 |---|---:|---:|---:|---:|
 | AT1-associated | 0.653 | 0.519 | 0.811 | 0.739 |
-| Interferon-associated | -0.054 | -0.222 | Not reported here | Not reported here |
+| Interferon-associated | -0.054 | -0.222 | -0.114 | -0.141 |
 | Remodeling-associated | 0.075 | 0.081 | 0.278 | 0.322 |
 
 The AT1-associated program showed the clearest positive descriptive association with injury time.
@@ -445,7 +447,7 @@ Several extended remodeling genes, including CTHRC1, IL11, and SERPINE1, showed 
 
 ## 3.7 Human epithelial program scores: IPF versus control
 
-The primary human comparison produced the following descriptive results.
+The primary human comparison produced the following descriptive results. The table reports the median of sample-level medians for seven provisional Sample_Name groups per diagnosis; it is not a cell-level inferential comparison. The IPF-minus-control differences in the all-sample scenario were −0.0929 for AT1, +0.0003 for IFN, and +0.0442 for remodeling. These are descriptive contrasts only.
 
 | Program | Control median of sample medians | IPF median of sample medians |
 |---|---:|---:|
@@ -525,9 +527,9 @@ Together, these findings support a multidimensional interpretation of ADI-associ
 
 ## 4.2 ADI-associated transcriptional heterogeneity
 
-The results do not support treating the Krt8⁺ ADI compartment as a single homogeneous transcriptional state.
+The results do not support treating the Krt8⁺ ADI compartment as a single homogeneous transcriptional state. The three programs showed different degrees of robustness and different temporal patterns.
 
-The three programs showed different degrees of robustness and different temporal patterns.
+Importantly, weak linear correlation between distinct program scores does not exclude a bimodal or multimodal structure in which subsets of cells express different programs at high levels. Such structure cannot be resolved by pairwise correlation alone and requires dedicated subclustering, mixture modelling, and stability assessment. This is directly aligned with the biological heterogeneity question motivating the project.
 
 In particular, the interferon-associated program was more sensitive to alternative gene-set definitions than the remodeling-associated program.
 
@@ -595,6 +597,19 @@ The study has several strengths:
 - Limitations of the reporter-associated dataset were explicitly assessed rather than assuming it provided independent validation.
 
 ## 4.8 Limitations
+
+1. **Biological replication:** The available metadata did not conclusively establish animal-level independence for GSE141259; patient-level independence in GSE135893 also requires confirmation.
+2. **Uneven temporal representation:** ADI cell counts and sample numbers vary across injury days; day 36 contains 14 ADI cells across two samples and day 54 contains only 3 ADI cells in one sample.
+3. **Reporter detection and depth:** GSE311198 contains one GEO sample record, a marked library-depth imbalance, and only seven EGFP⁺/Sprr1a⁺ cells in the analyzed matrix.
+4. **Gene-program scoring:** Scores depend on gene-set composition, normalization, expression prevalence, and control-gene selection; they are not direct measures of pathway activity or fate.
+5. **No inferential testing:** No inferential tests were performed; cells were not treated as independent biological replicates.
+6. **Human sample composition:** The primary human comparison contains seven provisional sample groups per diagnosis, and the magnitude of the AT1 contrast is sensitive to sample composition.
+7. **Cross-species interpretation:** Human epithelial program scores do not establish equivalence to mouse Krt8⁺ ADI identity.
+8. **No direct fate or functional evidence:** Expression scores cannot demonstrate successful AT1 regeneration, pathological fate, or causality.
+9. **No dedicated subclustering yet:** Discrete versus continuous ADI heterogeneity has not been tested with clustering stability, mixture modelling, or sample recurrence.
+10. **No pseudobulk differential-expression analysis:** Sample-level pseudobulk and pathway enrichment remain future work.
+11. **Reporter subsampling results:** The depth-matched subsampling was performed, but replicate-level results are not reported here.
+12. **Output provenance:** The committed mouse scoring script specifies seed 42; previously generated outputs should be regenerated or linked to run logs for strict computational provenance.
 
 ### Biological replication
 
@@ -688,6 +703,13 @@ The following steps would strengthen the study:
 
 The project used publicly available datasets:
 
+- **Phase II repository:** https://github.com/AminMosallanejad339/Krt8_ADI_Biology
+- **Phase I repository (methodological sensitivity analysis):** https://github.com/AminMosallanejad339/Krt8-ADI-Sensitivity-Analysis
+
+The primary mouse scoring script (scripts/score_adi_gene_programs.py) explicitly defines SEED = 42 and passes it to scanpy.tl.score_genes. This resolves the mouse scoring-seed documentation discrepancy for the committed workflow. The human scoring and GSE311198 subsampling analyses use seed 42026 in their respective workflows; these values should not be conflated.
+
+The script setting confirms the committed workflow configuration. If strict provenance of previously generated output files is required, the outputs should be regenerated from the committed script or matched to an archived run log.
+
 - GSE141259 — primary mouse discovery dataset.
 - GSE311198 — supporting mouse reporter-associated dataset.
 - GSE135893 — human IPF dataset.
@@ -711,6 +733,27 @@ All future modifications should be documented, and raw input data should remain 
 
 ---
 
+
+
+## Figure files
+
+The following publication-style PNGs are committed in the Phase II repository:
+
+**Figure 1.** Cell-level distributions of the three gene-program scores.  
+![Figure 1](https://raw.githubusercontent.com/AminMosallanejad339/Krt8_ADI_Biology/main/results/figures/01_cell_score_distributions_redesigned.png)
+
+**Figure 2.** Relationships among gene-program scores.  
+![Figure 2](https://raw.githubusercontent.com/AminMosallanejad339/Krt8_ADI_Biology/main/results/figures/02_cell_program_correlations_redesigned.png)
+
+**Figure 3.** Program correlation heatmaps.  
+![Figure 3](https://raw.githubusercontent.com/AminMosallanejad339/Krt8_ADI_Biology/main/results/figures/03_program_correlation_heatmaps_redesigned.png)
+
+**Figure 4.** Sample-level temporal patterns; PBS controls are excluded from the numeric injury-time analysis.  
+![Figure 4](https://raw.githubusercontent.com/AminMosallanejad339/Krt8_ADI_Biology/main/results/figures/04_temporal_sample_score_patterns_redesigned.png)
+
+**Figure 5.** Comparison of per-day sample-level mean and median summaries.  
+![Figure 5](https://raw.githubusercontent.com/AminMosallanejad339/Krt8_ADI_Biology/main/results/figures/05_mean_median_comparison_redesigned.png)
+
 # 8. Final Scientific Statement
 
 This project provides an exploratory, reproducible framework for examining the organization of AT1 differentiation-associated, interferon-associated, and remodeling-associated transcriptional programs in Krt8⁺ ADI-associated epithelial populations.
@@ -720,3 +763,13 @@ Its principal contribution is the separation of these transcriptional dimensions
 The findings generate biologically relevant hypotheses about epithelial-state heterogeneity and remodeling-associated transcription in lung injury. They do not establish definitive cell-fate transitions or causal mechanisms.
 
 Further progress depends primarily on confirmation of biological replication and validation using independent biological or functional evidence.
+
+
+# 9. References
+
+1. Strunz M, Simon LM, Ansari M, et al. **Alveolar regeneration through a Krt8+ transitional stem cell state that persists in human lung fibrosis.** *Nature Communications*. 2020;11:3559. doi:10.1038/s41467-020-17358-3. (Primary biological description of Krt8⁺ ADI; source study associated with GSE141259.)
+2. Habermann AC, Gutierrez AJ, Bui LT, et al. **Single-cell RNA sequencing reveals profibrotic roles of distinct epithelial and mesenchymal lineages in pulmonary fibrosis.** *Science Advances*. 2020;6(28):eaba1972. doi:10.1126/sciadv.aba1972. (Source study associated with GSE135893.)
+3. Peng F, Jiang C, Zheng Z, et al. **Transcriptomic signature-guided depletion of intermediate alveolar epithelial cells ameliorates pulmonary fibrosis in mice.** *Nature Communications*. 2026;17:1636. PMID: 40470235. (Source study associated with GSE311198.)
+4. Wolf FA, Angerer P, Theis FJ. **SCANPY: large-scale single-cell gene expression data analysis.** *Genome Biology*. 2018;19:15. doi:10.1186/s13059-017-1382-0.
+5. Scanpy documentation. scanpy.tl.score_genes. https://scanpy.readthedocs.io/ (accessed 18 December 2026).
+6. NCBI Gene Expression Omnibus. GSE141259, GSE311198, and GSE135893. https://www.ncbi.nlm.nih.gov/geo/.
