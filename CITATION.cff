@@ -1,10 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite it and the original GEO datasets."
-title: "Biology of Krt8+ Alveolar Differentiation Intermediate States Following Lung Injury"
+title: "Molecular Program Characterization of Krt8⁺ Alveolar Differentiation Intermediate Cells During Lung Injury and Repair"
 version: 1.0.0
 date-released: "2026-12-18"
 type: software
 license: MIT
+authors:
+  - family-names: Mosallanejad
+    given-names: Amin
+    email: mosallanejadamin1400@gmail.com
 keywords:
   - single-cell RNA sequencing
   - lung injury
@@ -15,3 +19,47 @@ keywords:
   - interferon
   - maladaptive remodeling
 repository-code: "https://github.com/AminMosallanejad339/Krt8_ADI_Biology"
+references:
+  - type: article
+    title: "Alveolar regeneration through a Krt8+ transitional stem cell state that persists in human lung fibrosis"
+    authors:
+      - family-names: Strunz
+        given-names: Maximilian
+      - family-names: Simon
+        given-names: Lukas M.
+      - family-names: Ansari
+        given-names: Meshal
+    journal: "Nature Communications"
+    volume: 11
+    start: 3559
+    year: 2020
+    doi: "10.1038/s41467-020-17358-3"
+  - type: article
+    title: "Single-cell RNA sequencing reveals profibrotic roles of distinct epithelial and mesenchymal lineages in pulmonary fibrosis"
+    authors:
+      - family-names: Habermann
+        given-names: Austin C.
+      - family-names: Gutierrez
+        given-names: Angelo J.
+      - family-names: Bui
+        given-names: Linh T.
+    journal: "Science Advances"
+    volume: 6
+    issue: 28
+    start: eaba1972
+    year: 2020
+    doi: "10.1126/sciadv.aba1972"
+  - type: article
+    title: "Transcriptomic signature-guided depletion of intermediate alveolar epithelial cells ameliorates pulmonary fibrosis in mice"
+    authors:
+      - family-names: Peng
+        given-names: Fei
+      - family-names: Jiang
+        given-names: Chao
+      - family-names: Zheng
+        given-names: Zhi
+    journal: "Nature Communications"
+    volume: 17
+    start: 1636
+    year: 2026
+    pmid: 40470235
