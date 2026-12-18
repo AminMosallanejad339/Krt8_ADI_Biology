@@ -1,191 +1,243 @@
 # Biology of Krt8+ Alveolar Differentiation Intermediate States Following Lung Injury
 
-## Project Overview
+**Organization and Temporal Dynamics of AT1 Differentiation-Associated, Interferon-Associated, and Maladaptive Remodeling-Associated Transcriptional Programs**
 
-This project investigates the organization, heterogeneity, and temporal dynamics of transcriptional programs within Krt8+ alveolar differentiation intermediate (ADI) cells following lung injury.
+## Project overview
 
-The study focuses on three major transcriptional programs:
+This project investigates the biological heterogeneity of Krt8+ alveolar differentiation intermediate (ADI) cells during lung injury and repair.
 
-1. **AT1 differentiation-associated program**
-2. **Interferon-associated program**
-3. **Maladaptive remodeling-associated program**
+The central question is:
 
-The central objective is to characterize how these transcriptional programs are distributed and co-organized within the Krt8+ ADI compartment during lung injury and repair, and to explore their potential associations with regenerative and maladaptive remodeling processes.
+> How are AT1 differentiation-associated, interferon-associated, and maladaptive remodeling-associated transcriptional programs distributed and co-organized within the Krt8+ ADI compartment during lung injury?
 
-## Study Phases
+Rather than treating Krt8+ ADI cells as a uniform transitional population, this project examines the relative expression of three distinct transcriptional programs and their temporal patterns.
 
-### Phase I — Methodological Foundation
+The study is an exploratory transcriptomic analysis. Its results describe gene-expression patterns and do not establish cell fate, successful regeneration, or irreversible pathological remodeling.
+
+## Research framework
+
+The project builds on a two-phase research strategy.
+
+### Phase I — Methodological foundation
 
 **Sensitivity Analysis of Krt8+ ADI Cell Population Stability in Pulmonary Fibrosis scRNA-seq Data**
 
-Phase I establishes the methodological foundation by examining the stability of Krt8+ ADI cell population identification under alternative annotation and quality-control considerations.
+Phase I established the methodological foundation for identifying and evaluating the stability of Krt8+ ADI populations in the GSE141259 dataset.
 
-### Phase II — Biological Exploration
+### Phase II — Biological exploration
 
-**Biology of Krt8+ Alveolar Differentiation Intermediate States Following Lung Injury**
+Phase II extends the analysis from population identification to the biological organization of transcriptional programs within the Krt8+ ADI compartment.
 
-Phase II builds on the Phase I foundation and explores transcriptional heterogeneity, gene-program organization, and temporal patterns within the Krt8+ ADI compartment.
+Three program domains are examined:
 
-## Datasets
+1. **AT1 differentiation-associated:** expression of genes associated with alveolar type 1 epithelial characteristics.
+2. **Interferon-associated:** expression of interferon-stimulated and immune-response-related genes.
+3. **Maladaptive remodeling-associated:** expression of genes associated with epithelial remodeling and injury-associated responses.
 
-| Dataset   | Role in this project                               |
-| --------- | -------------------------------------------------- |
-| GSE141259 | Primary discovery dataset                          |
-| GSE311198 | Supporting exploratory reporter-associated dataset |
-| GSE135893 | Human IPF cross-species contextual analysis        |
+These are expression-based indicators, not direct measurements of differentiation, interferon pathway activity, or pathological cell fate.
 
-### Dataset interpretation
+## Datasets and analytical roles
 
-- **GSE141259:** The primary dataset for investigating Krt8+ ADI transcriptional programs and their temporal patterns.
-- **GSE311198:** Used as supporting exploratory evidence for reporter-associated ADI populations. It is not considered an independent validation cohort.
-- **GSE135893:** Used to examine the human context of selected transcriptional programs in pulmonary fibrosis. Cross-species expression similarity does not establish cell identity or cell-fate equivalence.
+| Dataset                                                      | Role in this project                                         |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| [GSE141259](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141259) | Primary discovery dataset and main source for temporal analysis of Krt8+ ADI cells |
+| [GSE311198](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE311198) | Supporting exploratory analysis of reporter-associated ADI cells |
+| [GSE135893](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135893) | Human IPF cross-species contextual analysis                  |
 
-Raw datasets and large intermediate files are not included in this repository. Dataset access information is provided in `references/data_sources.md` and `data/README.md`.
+**Important dataset limitations**
 
-## Repository Structure
+- GSE141259 is the primary discovery dataset.
+- GSE311198 is a reporter-associated supporting dataset, not an independent validation cohort. Sprr1a-EGFP labels a subset of Krt8+ ADI cells and should not be interpreted as labeling all ADI cells.
+- GSE135893 provides human disease context. Cross-species expression similarity does not establish equivalent cell identity or cell fate.
+- Sample identifiers are not automatically equivalent to independent animal-level biological replicates.
+
+## Biological transcriptional programs
+
+The analysis uses predefined core and extended gene sets.
+
+### AT1 differentiation-associated
+
+Core genes: `Ager`, `Pdpn`, `Hopx`, `Aqp5`, `Cav1`
+
+Extended genes: `Clic5`, `Emp2`, `Igfbp2`, `Rtkn2`, `Gata6`
+
+### Interferon-associated
+
+Core genes: `Isg15`, `Ifit1`, `Ifit3`, `Mx2`, `Stat1`, `Irf7`
+
+Extended genes: `Ifit2`, `Mx1`, `Oas1a`, `Oas1g`, `Rsad2`, `Usp18`, `Stat2`, `Ifitm3`, `Bst2`, `Gbp2`, `Gbp3`
+
+### Maladaptive remodeling-associated
+
+Core genes: `Ctgf`, `Itgb6`, `Areg`, `Hbegf`, `Edn1`, `Lgals3`
+
+Extended genes: `Mmp7`, `Serpine1`, `Timp1`, `Fn1`, `Cthrc1`, `Il11`, `Il11ra1`
+
+ADI identity-associated genes such as `Krt8`, `Krt18`, `Krt19`, `Cldn4`, and `Sprr1a` are excluded from these program scores to avoid using population-defining markers as independent evidence of biological state.
+
+## Selected research figures
+
+The following figures are generated from the project analyses. GitHub displays them directly when the PNG files are included at the indicated relative paths.
+
+### 1. Cell-level transcriptional program score distributions
+
+This figure presents the distributions of AT1 differentiation-associated, interferon-associated, and maladaptive remodeling-associated scores across the analyzed Krt8+ ADI cells.
+
+
+
+### 2. Relationships between transcriptional programs
+
+This heatmap summarizes correlations between the transcriptional program scores. These relationships are exploratory and should not be interpreted as evidence of causal interactions or mutually exclusive cell states.
+
+
+
+### 3. Temporal patterns of sample-level program scores
+
+This figure displays sample-level transcriptional program scores across the injury time course. Sample-level summaries are used to avoid treating every cell as an independent biological replicate.
+
+
+
+### 4. Temporal patterns across samples
+
+This complementary visualization summarizes temporal variation in the analyzed samples and provides additional context for interpreting the distribution of program scores over time.
+
+
+
+## Analytical workflow
+
+The project follows a reproducible single-cell RNA-seq workflow.
+
+1. **Data acquisition and provenance:** retrieval and documentation of GEO source datasets and associated metadata.
+2. **Raw data organization:** construction of AnnData objects while preserving raw count information.
+3. **Quality-control assessment:** descriptive evaluation of library size, detected genes, mitochondrial expression, and sample-level distributions.
+4. **ADI population definition:** use of the primary Krt8+ ADI annotation, with alternative annotation considered as a sensitivity analysis.
+5. **Gene-program scoring:** calculation of core and extended transcriptional program scores.
+6. **Robustness assessment:** comparison of core versus extended signatures and examination of sample-level score relationships.
+7. **Temporal exploration:** assessment of sample-level program-score patterns across injury time points.
+8. **Cross-dataset contextual analysis:** exploratory assessment of reporter-associated mouse data and human IPF epithelial data.
+
+### Score calculation
+
+Gene-program scores were calculated using Scanpy's `score_genes` method after total-count normalization to 10,000 and log1p transformation.
+
+The principal scoring parameters were:
+
+- Normalization target: 10,000 counts per cell
+- Control genes: 50
+- Expression bins: 25
+- Random seed: 42026 for the primary mouse analysis
+
+Core and extended signatures were analyzed separately to assess sensitivity to gene-set composition.
+
+## Main exploratory findings
+
+### Mouse discovery dataset: GSE141259
+
+The primary analysis identified 2,388 cells annotated as Krt8+ ADI in the high-resolution dataset.
+
+Core-versus-extended signature agreement, assessed by Spearman correlation, was:
+
+| Program                           | Core versus extended agreement |
+| --------------------------------- | ------------------------------ |
+| AT1 differentiation-associated    | 0.778                          |
+| Interferon-associated             | 0.514                          |
+| Maladaptive remodeling-associated | 0.951                          |
+
+The results indicate different levels of robustness across the three gene programs. The interferon-associated score showed lower agreement between core and extended definitions than the other two programs.
+
+### Temporal associations
+
+Exploratory correlations between injury time and sample-level median scores showed:
+
+| Program                           | Core signature: all samples | Core signature: samples with at least 20 ADI cells |
+| --------------------------------- | --------------------------- | -------------------------------------------------- |
+| AT1 differentiation-associated    | 0.653                       | 0.519                                              |
+| Interferon-associated             | -0.054                      | -0.222                                             |
+| Maladaptive remodeling-associated | 0.075                       | 0.081                                              |
+
+For the extended signatures, the temporal correlation was 0.811 for AT1 and 0.278 for maladaptive remodeling when all eligible samples were considered.
+
+These observations are descriptive. Low ADI cell numbers in some late time-point samples limit temporal interpretation.
+
+### Human IPF contextual analysis: GSE135893
+
+The primary human comparison used Vanderbilt IPF and control samples, with seven samples in each group.
+
+Descriptive sample-level median scores were:
+
+| Program                           | Control | IPF    |
+| --------------------------------- | ------- | ------ |
+| AT1 differentiation-associated    | -0.030  | -0.122 |
+| Interferon-associated             | -0.052  | -0.052 |
+| Maladaptive remodeling-associated | 0.113   | 0.157  |
+
+These results suggest differences in the distributions of some transcriptional program scores, but substantial sample heterogeneity remains. No inferential statistical testing was performed.
+
+## Interpretation and limitations
+
+The combined analyses support investigating Krt8+ ADI cells as a transcriptionally heterogeneous compartment rather than assuming a single uniform intermediate state.
+
+However, several distinctions are essential:
+
+- AT1-associated gene expression does not prove successful AT1 differentiation or regeneration.
+- Interferon-associated expression does not by itself establish active interferon signaling.
+- Maladaptive remodeling-associated expression does not establish irreversible pathology or a specific cell fate.
+- A single marker, such as `Cdkn1a`, is not sufficient to establish cellular senescence.
+- Pseudotime, if explored, is hypothesis-generating and does not demonstrate lineage progression.
+- Transcriptomic co-expression does not establish causal interactions between programs.
+- The available sample metadata do not establish animal-level biological independence for all mouse samples.
+- The human analysis is cross-species contextual evidence, not direct validation of mouse ADI cell identity or fate.
+
+No inferential testing, causal inference, or definitive cell-fate claims are made in this project.
+
+## Reproducibility and repository organization
+
+The repository includes analysis scripts, configuration files, documentation, selected figures, tables, and reports.
 
 ```
 Krt8-ADI-Biology/
-│
 ├── README.md
 ├── LICENSE
 ├── CITATION.cff
-├── requirements.txt
 ├── .gitignore
-│
+├── requirements.txt
 ├── config/
-│   ├── analysis_config.yaml
-│   └── gene_programs.yaml
-│
 ├── data/
 │   └── README.md
-│
 ├── docs/
 │   ├── analysis_plan.md
 │   ├── decision_log.md
 │   ├── methods.md
-│   ├── FINAL_INTEGRATED_RESEARCH_REPORT.md
-│   └── reproducibility.md
-│
+│   ├── reproducibility.md
+│   └── FINAL_INTEGRATED_RESEARCH_REPORT.md
 ├── environment/
-│   └── environment.yml
-│
 ├── references/
-│   └── data_sources.md
-│
 ├── results/
 │   ├── figures/
+│   │   ├── gene_program_analysis/
+│   │   ├── qc_audit/
+│   │   └── temporal_pattern_analysis/
 │   ├── reports/
 │   └── tables/
-│
 └── scripts/
-    └── Python analysis scripts
 ```
 
-## Analytical Framework
+Raw and processed datasets are not included in the public repository. Refer to `data/README.md` and `references/data_sources.md` for dataset access and provenance information.
 
-The project uses a Scanpy- and AnnData-based single-cell RNA-sequencing workflow.
+The Conda environment specification and package requirements are provided to support reproducibility. Exact reproduction may also depend on the availability of the original GEO files and their metadata.
 
-The main analytical components include:
+## Project status
 
-- Construction and validation of the primary AnnData object.
-- Assessment of cell population annotations and quality-control characteristics.
-- Evaluation of alternative Krt8+ ADI annotation definitions.
-- Scoring of AT1 differentiation-associated, interferon-associated, and maladaptive remodeling-associated gene programs.
-- Comparison of core and extended gene-program signatures.
-- Assessment of gene-program score robustness.
-- Exploration of sample-level and temporal patterns.
-- Supporting analysis of reporter-associated cells in GSE311198.
-- Human epithelial transcriptional program analysis using GSE135893.
+Phase II is an exploratory biological analysis built on the methodological foundation of Phase I.
 
-## Gene-Program Definitions
+The current results establish a structured basis for investigating the organization and temporal dynamics of AT1 differentiation-associated, interferon-associated, and maladaptive remodeling-associated transcriptional programs in Krt8+ ADI cells.
 
-Three transcriptional programs are considered separately:
-
-### AT1 Differentiation-Associated Program
-
-A core signature and an extended signature are used to explore AT1-associated transcriptional characteristics.
-
-### Interferon-Associated Program
-
-Core and extended interferon-associated gene signatures are evaluated independently.
-
-### Maladaptive Remodeling-Associated Program
-
-Core and extended signatures are used to explore transcriptional characteristics associated with remodeling.
-
-ADI identity/context genes, including Krt8, Krt18, Krt19, Cldn4, and Sprr1a, are not treated as independent evidence of activity of these three programs.
-
-Mouse and human gene signatures are handled separately, and mouse-specific genes are not automatically assumed to have directly equivalent human counterparts.
-
-Detailed gene lists and configuration information are available in `config/gene_programs.yaml`.
-
-## Reproducibility
-
-The project uses Python 3.11 and a Scanpy-based computational environment.
-
-Environment specifications are provided in:
-
-- `requirements.txt`
-- `environment/environment.yml`
-
-To create the Conda environment:
-
-```
-conda env create -f environment/environment.yml
-conda activate krt8-adi-biology
-```
-
-Analysis scripts are provided in the `scripts/` directory.
-
-Before running individual scripts, users should obtain the corresponding GEO datasets and configure the required input and output paths for their local environment.
-
-Additional methodological and reproducibility information is provided in:
-
-- `docs/methods.md`
-- `docs/analysis_plan.md`
-- `docs/decision_log.md`
-- `docs/reproducibility.md`
-
-## Scientific Interpretation and Limitations
-
-The analyses in this project are exploratory and primarily descriptive.
-
-The following interpretive limitations are important:
-
-1. Gene-program scores represent transcriptional patterns and do not directly establish cell fate or successful alveolar regeneration.
-2. Maladaptive remodeling-associated expression does not independently demonstrate pathological progression.
-3. Interferon-associated expression is analyzed separately from AT1 differentiation and remodeling-associated programs.
-4. Pseudotime analyses, where used, are hypothesis-generating and do not establish lineage relationships or actual cell transitions.
-5. Inferred cell-cell communication patterns should be interpreted as computational hypotheses rather than experimentally demonstrated interactions.
-6. GSE311198 provides supporting reporter-associated evidence and is not treated as an independent validation cohort.
-7. GSE135893 provides human cross-species contextual evidence but does not establish direct equivalence between mouse and human cell populations.
-8. Biological replicate identity and independence must be considered when interpreting sample-level summaries.
-
-These limitations are incorporated into the analysis plan, methods, and decision documentation.
-
-## Data Availability
-
-All datasets used in this project are publicly available through the NCBI Gene Expression Omnibus:
-
-- GSE141259: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141259
-- GSE311198: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE311198
-- GSE135893: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135893
-
-Raw sequencing data, large processed AnnData files, and temporary intermediate files are intentionally excluded from this repository.
-
-## Project Status
-
-This repository contains the research documentation, analysis scripts, configuration files, and reproducibility resources for the Krt8+ ADI biology project.
-
-The repository is intended to provide a transparent and reproducible record of the computational workflow and its scientific interpretation.
+Further biological validation and improved resolution of biological replicate identity would be required before making stronger conclusions about regeneration, persistent remodeling, or cell fate.
 
 ## Citation
 
-If you use this repository, please cite the project repository and the original GEO datasets.
-
-Repository citation metadata will be maintained in `CITATION.cff`.
+If you use this repository, please cite the project using the information in `CITATION.cff`.
 
 ## License
 
-This project is distributed under the license specified in the `LICENSE` file.
+This project is distributed under the license specified in `LICENSE`.
