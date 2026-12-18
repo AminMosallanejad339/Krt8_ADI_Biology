@@ -249,6 +249,10 @@ Phase II is an exploratory biological analysis built on the methodological found
 
 Further biological validation, better-resolved biological replicate metadata, and independent datasets will be required before making stronger conclusions about regeneration, persistent remodeling, or cell fate.
 
+## Acknowledgements
+
+I gratefully acknowledge **Dr. Shahram Aliyari, PhD**, for his constructive scientific feedback, thoughtful suggestions, and encouragement following the National Bioinformatics Program workshop. His comments helped refine the biological direction and interpretation of this project.
+
 ## Citation
 
 If you use this repository, please cite the project using the information in `CITATION.cff`.
