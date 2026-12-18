@@ -70,6 +70,8 @@ ADI identity-associated genes (`Krt8`, `Krt18`, `Krt19`, `Cldn4`, and `Sprr1a`) 
 
 ## Selected results and figures
 
+**Publication-style results summary:** [Open the evidence-linked Results Overview](results/RESULTS_OVERVIEW.md), including vector figures for cell-level correlations, temporal associations, and the human Vanderbilt comparison.
+
 The figures below are the actual PNG outputs committed in this repository. Captions describe what is plotted and avoid assigning causal or cell-fate meaning to correlations.
 
 ### 1. Cell-level co-organization of core programs
@@ -84,7 +86,7 @@ The heatmaps compare Spearman correlations calculated from pooled cells with cor
 
 These results do not support strong cell-level co-variation among the three core scores in this analysis. Correlation is not evidence of a direct biological interaction.
 
-![Core program correlation comparison](results/figures/gene_program_analysis/03_program_correlation_heatmaps.png)
+![Publication-ready core-program correlation comparison](results/figures/publication_ready/core_program_correlations.svg)
 
 ### 3. Sample-level temporal distribution of program scores
 
@@ -92,7 +94,9 @@ Each point represents a sample-level median score at an injury time point. Core 
 
 The figure shows marked between-sample variation. Later time points include samples with relatively few ADI cells, so apparent temporal patterns should be interpreted cautiously.
 
-![Sample-level temporal distribution of ADI gene-program scores](results/figures/gene_program_analysis/04_temporal_sample_score_patterns.png)
+![Publication-ready temporal association summary](results/figures/publication_ready/temporal_associations.svg)
+
+The original sample-level score distribution plot remains available [here](results/figures/gene_program_analysis/04_temporal_sample_score_patterns.png) as a detailed supplementary view.
 
 ### 4. Temporal patterns with ADI cell-count eligibility indicated
 
@@ -181,6 +185,14 @@ The primary human comparison used Vanderbilt IPF and control samples, with seven
 | Maladaptive remodeling-associated | 0.113 | 0.157 |
 
 The AT1 score median was lower in the IPF group, the IFN medians were nearly identical, and the remodeling median was higher in IPF. Sample heterogeneity was substantial. No inferential statistical testing was performed; these values are descriptive and do not establish a disease-associated effect.
+
+### Human Vanderbilt IPF versus Control: sample-level context
+
+The primary human comparison contains seven Vanderbilt samples per group. The median-of-sample-medians were −0.030 versus −0.122 for AT1 core, −0.052 versus −0.052 for IFN core, and 0.113 versus 0.157 for remodeling core (Control versus IPF). The sample-level values are heterogeneous and descriptive; no inferential testing was performed.
+
+![Human Vanderbilt sample-level program scores](results/figures/publication_ready/human_vanderbilt_sample_scores.svg)
+
+For the complete source-linked summary and figure set, see [results/RESULTS_OVERVIEW.md](results/RESULTS_OVERVIEW.md).
 
 ## Interpretation and limitations
 
