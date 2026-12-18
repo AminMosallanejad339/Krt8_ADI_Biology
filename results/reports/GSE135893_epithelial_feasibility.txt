@@ -1,0 +1,48 @@
+GSE135893 epithelial feasibility audit (corrected grouping)
+===========================================================
+Total annotated cells: 114,396
+Unique patients: 30
+Unique libraries: 43
+Patient rows in output: 30
+All patient rows have positive cell counts: True
+Total epithelial cells: 37,325
+
+[Diagnosis x source summary]
+Diagnosis Sample_Source  patients  total_cells  epithelial_cells  patients_with_epithelial  patients_with_transitional_AT2  transitional_AT2_cells  AT2_cells  AT1_cells
+  Control           DNA         3         8359              2831                         3                               3                      71       2293        171
+  Control    Vanderbilt         7        23285              5599                         7                               7                     372       2100        301
+      IPF           NTI         5        17820              2370                         5                               4                      19        147         14
+      IPF    Vanderbilt         7        39862             22521                         7                               7                     562       3078         82
+
+[Observed IPF/control patients]
+Sample_Name Diagnosis Sample_Source  total_cells  epithelial_cells  unique_libraries  Transitional AT2  AT2  AT1  KRT5-/KRT17+  Basal  Proliferating Epithelial Cells  transitional_AT2_fraction_of_epithelial
+    THD0001   Control           DNA         2218              1331                 1                38 1219   11             0      2                              47                                 0.028550
+    THD0002   Control           DNA         2647              1258                 1                29 1044  104             0     12                               0                                 0.023052
+    THD0005   Control           DNA         3494               242                 3                 4   30   56             0      1                               0                                 0.016529
+    VUHD071   Control    Vanderbilt         2195               208                 1                 1   98    0             0      3                               2                                 0.004808
+     VUHD65   Control    Vanderbilt         2552              1109                 1                55  328   14             1      7                               6                                 0.049594
+     VUHD66   Control    Vanderbilt         2802              1817                 1               110  504   40            12      1                               6                                 0.060539
+     VUHD67   Control    Vanderbilt         7612              1912                 1               188 1120  200             0     37                              16                                 0.098326
+     VUHD68   Control    Vanderbilt         5815               117                 1                 2   42    8             0      1                               0                                 0.017094
+     VUHD69   Control    Vanderbilt          800                30                 1                 2    4    3             0      0                               2                                 0.066667
+     VUHD70   Control    Vanderbilt         1509               406                 1                14    4   36             0      1                               0                                 0.034483
+    TILD001       IPF           NTI         2128               230                 1                 0    2    0             0     27                               0                                 0.000000
+    TILD006       IPF           NTI         3313               307                 2                 5   36    0            15     29                               6                                 0.016287
+    TILD010       IPF           NTI         1584               557                 1                 7   29    3             0    153                               8                                 0.012567
+    TILD015       IPF           NTI         6402               485                 2                 6   19    4            14     48                               3                                 0.012371
+    TILD028       IPF           NTI         4393               791                 2                 1   61    7             7    101                               3                                 0.001264
+    VUILD53       IPF    Vanderbilt         1116               479                 1                 1  109    2             2     32                               1                                 0.002088
+    VUILD59       IPF    Vanderbilt        15142              5912                 2               500 1838   23            77    551                             102                                 0.084574
+    VUILD60       IPF    Vanderbilt         8463              6195                 2                18  137   36           110    444                              19                                 0.002906
+    VUILD61       IPF    Vanderbilt         8408              6434                 2                12  395   20            11     84                              35                                 0.001865
+    VUILD63       IPF    Vanderbilt         2124               407                 1                 8   99    0             7     15                               3                                 0.019656
+    VUILD64       IPF    Vanderbilt         1419              1163                 1                 3  428    1           127     14                               3                                 0.002580
+    VUILD65       IPF    Vanderbilt         3190              1931                 2                20   72    0             4    288                              39                                 0.010357
+
+[Sample metadata consistency]
+Samples with multiple diagnoses: 0
+Samples with multiple sources: 0
+Samples with multiple libraries: 12
+
+No cells were filtered.
+No normalization or gene-level scoring was performed.

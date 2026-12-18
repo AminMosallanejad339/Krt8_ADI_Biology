@@ -1,0 +1,71 @@
+
+[GENES FILE PREVIEW]
+RP11-34P13.3
+FAM138A
+OR4F5
+RP11-34P13.7
+RP11-34P13.8
+RP11-34P13.14
+RP11-34P13.9
+FO538757.3
+
+[BARCODES FILE PREVIEW]
+F01157_AAACCTGAGCATCATC
+F01157_AAACCTGGTGAACCTT
+F01157_AAACCTGTCATCGCTC
+F01157_AAACCTGTCATGCTCC
+F01157_AAACCTGTCCACGTTC
+F01157_AAACGGGAGCTGCCCA
+F01157_AAACGGGGTGAACCTT
+F01157_AAACGGGGTTACGACT
+
+[MATRIX FILE PREVIEW]
+%%MatrixMarket matrix coordinate integer general
+33694 220213 338061955
+19 1 1
+28 1 1
+46 1 4
+50 1 2
+60 1 1
+62 1 1
+
+[GENE/BARCODE INVENTORY]
+Gene rows: 33694
+Unique gene rows: 33694
+Duplicate gene rows: 0
+Barcode rows: 220213
+Unique barcodes: 220213
+Duplicate barcodes: 0
+
+[MATRIX MARKET]
+Header: %%MatrixMarket matrix coordinate integer general
+Dimension line: 33694 220213 338061955
+Rows: 33694
+Columns: 220213
+Nonzero entries: 338061955
+
+[METADATA]
+Rows: 114396
+Columns: ['Unnamed: 0', 'orig.ident', 'nCount_RNA', 'nFeature_RNA', 'Diagnosis', 'Sample_Name', 'Sample_Source', 'Status', 'percent.mt', 'nCount_SCT', 'nFeature_SCT', 'seurat_clusters', 'population', 'celltype']
+First 5 values in first column:
+F00431_AGAGCTTGTAGAGGAA
+F01380_GATCTAGTCTTGCCGT
+F01391_AGTCTTTAGGTTACCT
+F01391_ATCCACCAGGAGTCTG
+F01391_CTCGTCATCATCTGCC
+First-column rows: 114396
+First-column unique values: 114396
+First-column duplicates: 0
+
+[BARCODE ALIGNMENT]
+Metadata IDs exactly equal barcode list in order: False
+Same barcode sets: False
+Metadata IDs absent from barcode file: 0
+Barcodes absent from metadata: 105817
+Examples barcode-only: ['ILD61-2_GTTCGGGTCTATCCCG', 'F01392_GTCACGGGTCACTTCC', 'F01392_ACTTACTTCCCTTGTG', 'HD68_GCTTGAATCTCGGACG', 'F01157_CTCGTCAAGTGACTCT', 'ILD53_AGAATAGCATCACCCT', 'F01379_CAGCCGACAGTATGCT', 'ILD58_TATTACCGTTCCCTTG', 'ILD60-2_AGTGTCAGTCGACTAT', 'ILD62-1_AAACGGGCACATTCGA']
+
+[DIMENSION CONSISTENCY]
+Matrix rows == gene rows: True
+Matrix columns == barcode rows: True
+Matrix columns == metadata rows: False
+Matrix rows == barcode rows: False

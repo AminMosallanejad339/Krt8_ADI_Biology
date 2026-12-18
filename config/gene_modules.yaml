@@ -1,0 +1,29 @@
+# Candidate gene sets for exploratory scoring.
+# Confirm species symbols, detectability, and literature rationale before analysis.
+ADI_Core:
+  genes: [Sprr1a, Krt8, Krt18, Krt19, Cldn4]
+  interpretation: "ADI-associated identity/context module; avoid using it as independent evidence after selecting cells with the same genes."
+
+AT1_associated:
+  genes: [Ager, Pdpn, Aqp5, Hopx, Cav1]
+  interpretation: "AT1 differentiation-associated transcriptional program; not proof of completed AT1 fate."
+
+Interferon_associated:
+  genes: [Isg15, Oas2, Ifit3, Irf7, Ifi44]
+  interpretation: "Interferon-associated transcriptional response."
+
+Basaloid_associated:
+  genes: [Krt17, Trp63, Krt5]
+  interpretation: "Basaloid-associated indicator; interpret cautiously and report genes individually."
+
+TGFb_associated:
+  genes: [Itgb6, Mmp7]
+  interpretation: "Candidate remodeling-associated indicators; these genes alone do not establish TGF-beta pathway activity."
+
+IL11_associated:
+  genes: [Il11, Il11ra1]
+  interpretation: "Report ligand and receptor separately; expression alone does not demonstrate signaling."
+
+Senescence_associated:
+  genes: [Cdkn1a, Cdkn2a]
+  interpretation: "Candidate senescence-associated indicators; Cdkn1a alone is not sufficient to establish senescence."

@@ -1,0 +1,24 @@
+D18 GENE PROGRAM VISUALIZATION REPORT
+============================================================
+Cells: 2388
+Samples: 31
+Samples with fewer than 20 ADI cells: 5
+
+Small ADI samples:
+sample_id time_point  n_adi_cells
+   D36-E1     day 36           10
+   D36-E2     day 36            4
+   D54-E2     day 54            3
+    NC-E1    d14_PBS            1
+    NC-E2    d14_PBS            2
+
+Figures generated:
+01_cell_score_distributions.png/.pdf
+02_cell_program_correlations.png/.pdf
+03_program_correlation_heatmaps.png/.pdf
+04_temporal_sample_score_patterns.png/.pdf
+
+No filtering, normalization, or scoring was performed in this step.
+All temporal plots are descriptive.
+PBS controls are displayed separately from injury time points.
+Samples with fewer than 20 ADI cells are explicitly annotated.

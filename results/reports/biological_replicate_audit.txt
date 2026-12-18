@@ -1,0 +1,124 @@
+BIOLOGICAL REPLICATE AUDIT
+============================================================
+
+Cells: 32559
+Samples: 32
+Identifiers: 32
+Time points: 18
+
+SAMPLE TO IDENTIFIER ONE-TO-ONE:
+True
+IDENTIFIER TO SAMPLE ONE-TO-ONE:
+True
+
+SAMPLE-LEVEL MAPPING:
+sample_id  n_cells  n_identifiers  n_time_points identifiers time_points
+   D10-E1     1247              1              1     muc9285      day 10
+   D10-E2      996              1              1     muc9293      day 10
+   D11-E1      805              1              1     muc9277      day 11
+   D11-E2      972              1              1     muc9268      day 11
+   D12-E1     1067              1              1     muc9294      day 12
+   D12-E2      797              1              1     muc9283      day 12
+   D13-E1     1133              1              1     muc9288      day 13
+   D13-E2      913              1              1     muc9296      day 13
+   D15-E1      982              1              1     muc9280      day 15
+   D15-E2     1273              1              1     muc9276      day 15
+    D2-E1     1295              1              1     muc9274       day 2
+    D2-E2      850              1              1     muc9284       day 2
+    D21-E     2088              1              1     muc9286      day 21
+    D28-E       48              1              1     muc9297      day 28
+    D3-E1     1300              1              1     muc9292       day 3
+    D3-E2     1165              1              1     muc9273       day 3
+   D36-E1     1143              1              1     muc9281      day 36
+   D36-E2     1089              1              1     muc9265      day 36
+    D4-E1     1223              1              1     muc9275       day 4
+    D4-E2     1392              1              1     muc9289       day 4
+    D5-E1     1248              1              1     muc9278       day 5
+    D5-E2     1156              1              1     muc9290       day 5
+   D54-E2      879              1              1     muc9279      day 54
+    D6-E1      882              1              1     muc9282       day 6
+    D7-E1      728              1              1     muc9267       day 7
+    D7-E2      774              1              1     muc9272       day 7
+    D8-E1      598              1              1     muc9270       day 8
+    D8-E2      595              1              1     muc9291       day 8
+    D9-E1      685              1              1     muc9269       day 9
+    D9-E2      860              1              1     muc9295       day 9
+    NC-E1     1042              1              1     muc9271     d14_PBS
+    NC-E2     1334              1              1     muc9287     d14_PBS
+
+IDENTIFIER-LEVEL MAPPING:
+identifier  n_cells  n_samples  n_time_points sample_ids time_points
+   muc9265     1089          1              1     D36-E2      day 36
+   muc9267      728          1              1      D7-E1       day 7
+   muc9268      972          1              1     D11-E2      day 11
+   muc9269      685          1              1      D9-E1       day 9
+   muc9270      598          1              1      D8-E1       day 8
+   muc9271     1042          1              1      NC-E1     d14_PBS
+   muc9272      774          1              1      D7-E2       day 7
+   muc9273     1165          1              1      D3-E2       day 3
+   muc9274     1295          1              1      D2-E1       day 2
+   muc9275     1223          1              1      D4-E1       day 4
+   muc9276     1273          1              1     D15-E2      day 15
+   muc9277      805          1              1     D11-E1      day 11
+   muc9278     1248          1              1      D5-E1       day 5
+   muc9279      879          1              1     D54-E2      day 54
+   muc9280      982          1              1     D15-E1      day 15
+   muc9281     1143          1              1     D36-E1      day 36
+   muc9282      882          1              1      D6-E1       day 6
+   muc9283      797          1              1     D12-E2      day 12
+   muc9284      850          1              1      D2-E2       day 2
+   muc9285     1247          1              1     D10-E1      day 10
+   muc9286     2088          1              1      D21-E      day 21
+   muc9287     1334          1              1      NC-E2     d14_PBS
+   muc9288     1133          1              1     D13-E1      day 13
+   muc9289     1392          1              1      D4-E2       day 4
+   muc9290     1156          1              1      D5-E2       day 5
+   muc9291      595          1              1      D8-E2       day 8
+   muc9292     1300          1              1      D3-E1       day 3
+   muc9293      996          1              1     D10-E2      day 10
+   muc9294     1067          1              1     D12-E1      day 12
+   muc9295      860          1              1      D9-E2       day 9
+   muc9296      913          1              1     D13-E2      day 13
+   muc9297       48          1              1      D28-E      day 28
+
+REPLICATE COUNTS BY TIME POINT:
+time_point  n_cells  n_samples  n_identifiers
+   d14_PBS     2376          2              2
+    day 10     2243          2              2
+    day 11     1777          2              2
+    day 12     1864          2              2
+    day 13     2046          2              2
+    day 15     2255          2              2
+     day 2     2145          2              2
+    day 21     2088          1              1
+    day 28       48          1              1
+     day 3     2465          2              2
+    day 36     2232          2              2
+     day 4     2615          2              2
+     day 5     2404          2              2
+    day 54      879          1              1
+     day 6      882          1              1
+     day 7     1502          2              2
+     day 8     1193          2              2
+     day 9     1545          2              2
+
+METADATA FILE INVENTORY:
+                                                     file extension  size_bytes
+backup_GSE141259/GSE141259_HighResolution_barcodes.txt.gz   .txt.gz      171842
+backup_GSE141259/GSE141259_HighResolution_cellinfo.csv.gz   .csv.gz     1424472
+   backup_GSE141259/GSE141259_HighResolution_genes.txt.gz   .txt.gz       70000
+     backup_GSE141259/GSE141259_WholeLung_barcodes.txt.gz   .txt.gz      155204
+     backup_GSE141259/GSE141259_WholeLung_cellinfo.csv.gz   .csv.gz      383214
+        backup_GSE141259/GSE141259_WholeLung_genes.txt.gz   .txt.gz       68512
+      data/input/GSE141259_HighResolution_barcodes.txt.gz   .txt.gz      171842
+      data/input/GSE141259_HighResolution_cellinfo.csv.gz   .csv.gz     1424472
+         data/input/GSE141259_HighResolution_genes.txt.gz   .txt.gz       70000
+           data/input/GSE141259_WholeLung_barcodes.txt.gz   .txt.gz      155204
+           data/input/GSE141259_WholeLung_cellinfo.csv.gz   .csv.gz      383214
+              data/input/GSE141259_WholeLung_genes.txt.gz   .txt.gz       68512
+
+IMPORTANT LIMITATION:
+Unique sample_id or identifier values do not prove independent biological replication.
+The biological meaning of these fields must be verified from the original study documentation.
+No samples or cells were removed.
+No statistical inference was performed.

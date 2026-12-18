@@ -1,0 +1,81 @@
+GSE135893 signature coverage audit
+================================================
+AnnData shape: (114396, 33694)
+Vanderbilt IPF/Control epithelial cells: 28120
+Transitional AT2 cells in selected subset: 934
+
+[Gene symbol coverage]
+            program requested_gene candidate_symbols matched_var_name  present                                                       mapping_note
+           AT1_core           AGER              AGER             AGER     True                                                                   
+           AT1_core           PDPN              PDPN             PDPN     True                                                                   
+           AT1_core           HOPX              HOPX             HOPX     True                                                                   
+           AT1_core           AQP5              AQP5             AQP5     True                                                                   
+           AT1_core           CAV1              CAV1             CAV1     True                                                                   
+       AT1_extended          CLIC5             CLIC5            CLIC5     True                                                                   
+       AT1_extended           EMP2              EMP2             EMP2     True                                                                   
+       AT1_extended         IGFBP2            IGFBP2           IGFBP2     True                                                                   
+       AT1_extended          RTKN2             RTKN2            RTKN2     True                                                                   
+       AT1_extended          GATA6             GATA6            GATA6     True                                                                   
+           IFN_core          ISG15             ISG15            ISG15     True                                                                   
+           IFN_core          IFIT1             IFIT1            IFIT1     True                                                                   
+           IFN_core          IFIT3             IFIT3            IFIT3     True                                                                   
+           IFN_core            MX2               MX2              MX2     True                                                                   
+           IFN_core          STAT1             STAT1            STAT1     True                                                                   
+           IFN_core           IRF7              IRF7             IRF7     True                                                                   
+       IFN_extended          IFIT2             IFIT2            IFIT2     True                                                                   
+       IFN_extended            MX1               MX1              MX1     True                                                                   
+       IFN_extended          OAS1A             OAS1A                     False Mouse-associated symbol; do not assume one-to-one human orthology.
+       IFN_extended          OAS1G             OAS1G                     False Mouse-associated symbol; do not assume one-to-one human orthology.
+       IFN_extended          RSAD2             RSAD2            RSAD2     True                                                                   
+       IFN_extended          USP18             USP18            USP18     True                                                                   
+       IFN_extended          STAT2             STAT2            STAT2     True                                                                   
+       IFN_extended         IFITM3            IFITM3           IFITM3     True                                                                   
+       IFN_extended           BST2              BST2             BST2     True                                                                   
+       IFN_extended           GBP2              GBP2             GBP2     True                                                                   
+       IFN_extended           GBP3              GBP3             GBP3     True                                                                   
+    Remodeling_core           CTGF         CTGF;CCN2             CTGF     True         Human CTGF may be represented by the approved symbol CCN2.
+    Remodeling_core          ITGB6             ITGB6            ITGB6     True                                                                   
+    Remodeling_core           AREG              AREG             AREG     True                                                                   
+    Remodeling_core          HBEGF             HBEGF            HBEGF     True                                                                   
+    Remodeling_core           EDN1              EDN1             EDN1     True                                                                   
+    Remodeling_core         LGALS3            LGALS3           LGALS3     True                                                                   
+Remodeling_extended           MMP7              MMP7             MMP7     True                                                                   
+Remodeling_extended       SERPINE1          SERPINE1         SERPINE1     True                                                                   
+Remodeling_extended          TIMP1             TIMP1            TIMP1     True                                                                   
+Remodeling_extended            FN1               FN1              FN1     True                                                                   
+Remodeling_extended         CTHRC1            CTHRC1           CTHRC1     True                                                                   
+Remodeling_extended           IL11              IL11             IL11     True                                                                   
+Remodeling_extended        IL11RA1    IL11RA1;IL11RA           IL11RA     True                                                                   
+
+[Program coverage summary]
+            program diagnosis                cell_group  genes_in_signature  genes_present_in_matrix  genes_detected_in_cells
+           AT1_core   Control          Transitional_AT2                   5                        5                        5
+           AT1_core   Control all_epithelial_Vanderbilt                   5                        5                        5
+           AT1_core       IPF          Transitional_AT2                   5                        5                        5
+           AT1_core       IPF all_epithelial_Vanderbilt                   5                        5                        5
+       AT1_extended   Control          Transitional_AT2                   5                        5                        5
+       AT1_extended   Control all_epithelial_Vanderbilt                   5                        5                        5
+       AT1_extended       IPF          Transitional_AT2                   5                        5                        5
+       AT1_extended       IPF all_epithelial_Vanderbilt                   5                        5                        5
+           IFN_core   Control          Transitional_AT2                   6                        6                        6
+           IFN_core   Control all_epithelial_Vanderbilt                   6                        6                        6
+           IFN_core       IPF          Transitional_AT2                   6                        6                        6
+           IFN_core       IPF all_epithelial_Vanderbilt                   6                        6                        6
+       IFN_extended   Control          Transitional_AT2                  11                        9                        9
+       IFN_extended   Control all_epithelial_Vanderbilt                  11                        9                        9
+       IFN_extended       IPF          Transitional_AT2                  11                        9                        9
+       IFN_extended       IPF all_epithelial_Vanderbilt                  11                        9                        9
+    Remodeling_core   Control          Transitional_AT2                   6                        6                        6
+    Remodeling_core   Control all_epithelial_Vanderbilt                   6                        6                        6
+    Remodeling_core       IPF          Transitional_AT2                   6                        6                        6
+    Remodeling_core       IPF all_epithelial_Vanderbilt                   6                        6                        6
+Remodeling_extended   Control          Transitional_AT2                   7                        7                        7
+Remodeling_extended   Control all_epithelial_Vanderbilt                   7                        7                        7
+Remodeling_extended       IPF          Transitional_AT2                   7                        7                        6
+Remodeling_extended       IPF all_epithelial_Vanderbilt                   7                        7                        7
+
+Raw counts were used for detection (count > 0).
+No normalization, scoring, filtering, or statistical testing was performed.
+Symbol matching is not proof of orthology or functional equivalence.
+OAS1A/OAS1G were not automatically mapped to human OAS1.
+Transitional AT2 results are descriptive and subject to sample imbalance.

@@ -1,0 +1,10 @@
+Sample_Source,Diagnosis,Status,sample_name_n,orig_ident_n,cell_n,min_cells_per_sample,median_cells_per_sample,max_cells_per_sample
+DNA,Control,Control,3,5,8359,2218,2647.0,3494
+NTI,ILD,Disease,1,2,4006,4006,4006.0,4006
+NTI,IPF,Disease,5,8,17820,1584,3313.0,6402
+NTI,Sarcoidosis,Disease,1,2,3082,3082,3082.0,3082
+Vanderbilt,Control,Control,7,7,23285,800,2552.0,7612
+Vanderbilt,IPF,Disease,7,11,39862,1116,3190.0,15142
+Vanderbilt,NSIP,Disease,3,4,8638,376,2749.0,5513
+Vanderbilt,Sarcoidosis,Disease,1,1,1809,1809,1809.0,1809
+Vanderbilt,cHP,Disease,2,3,7535,750,3767.5,6785

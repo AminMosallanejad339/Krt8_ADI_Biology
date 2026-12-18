@@ -1,0 +1,13 @@
+score,program,tier,sample_subset,n_samples,n_distinct_days,spearman_rho_time_vs_sample_median
+AT1_differentiation_associated_core_score_median,AT1,core,all_samples,29,16,0.653263452452065
+AT1_differentiation_associated_core_score_median,AT1,core,at_least_20_cells,26,14,0.5186718733782414
+AT1_differentiation_associated_full_score_median,AT1,full,all_samples,29,16,0.8109051994750518
+AT1_differentiation_associated_full_score_median,AT1,full,at_least_20_cells,26,14,0.7386106730538232
+IFN_associated_core_score_median,IFN,core,all_samples,29,16,-0.05427415390462775
+IFN_associated_core_score_median,IFN,core,at_least_20_cells,26,14,-0.22233688627640602
+IFN_associated_full_score_median,IFN,full,all_samples,29,16,-0.11446912459885124
+IFN_associated_full_score_median,IFN,full,at_least_20_cells,26,14,-0.14080194184838657
+Maladaptive_remodeling_associated_core_score_median,Remodeling,core,all_samples,29,16,0.07524371336777938
+Maladaptive_remodeling_associated_core_score_median,Remodeling,core,at_least_20_cells,26,14,0.08119236062790174
+Maladaptive_remodeling_associated_full_score_median,Remodeling,full,all_samples,29,16,0.27753828701230093
+Maladaptive_remodeling_associated_full_score_median,Remodeling,full,at_least_20_cells,26,14,0.32168618831054735

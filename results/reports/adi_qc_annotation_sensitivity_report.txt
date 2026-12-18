@@ -1,0 +1,85 @@
+ADI QC FLAG AND ANNOTATION SENSITIVITY REPORT
+====================================================
+
+FLAG REASON COUNTS
+----------------------------------------------------
+     criterion  flagged_cells
+low_counts_300              0
+low_counts_500             12
+ low_genes_250              0
+ low_genes_300              2
+   high_mito_5             13
+  high_mito_10              0
+
+FLAG OVERLAP
+----------------------------------------------------
+ number_of_reasons  number_of_cells
+                 1               25
+                 2                1
+
+FLAGGED CELLS AND THEIR REASONS
+----------------------------------------------------
+        cell_barcode sample_id time_point  raw_total_counts  raw_n_genes_by_counts  raw_pct_counts_mt  n_individual_flags                 flag_reasons
+muc9265_TGCAGGTCGTAA    D36-E2     day 36               486                    412           1.234568                   1               low_counts_500
+muc9269_AGAAACTGGCTT     D9-E1      day 9              1401                    847           5.281941                   1                  high_mito_5
+muc9270_CTTGACAACGGA     D8-E1      day 8              4632                   2147           5.051813                   1                  high_mito_5
+muc9270_ACGCCTTCTACG     D8-E1      day 8              1023                    567           6.744868                   1                  high_mito_5
+muc9270_ATTGGTTCTTTC     D8-E1      day 8               982                    725           5.091650                   1                  high_mito_5
+muc9270_GGACCATATCCA     D8-E1      day 8               752                    511           8.909574                   1                  high_mito_5
+muc9276_ACTCCGACCAAG    D15-E2     day 15               946                    647           8.033827                   1                  high_mito_5
+muc9277_CCCCGGAGCTTG    D11-E1     day 11               785                    478           5.605096                   1                  high_mito_5
+muc9279_TTTAGGGTCAGG    D54-E2     day 54               368                    311           0.000000                   1               low_counts_500
+muc9281_GCCTCGGCATTT    D36-E1     day 36               484                    383           0.206612                   1               low_counts_500
+muc9281_AAGGGAACCTTT    D36-E1     day 36               412                    333           1.456311                   1               low_counts_500
+muc9283_GTAGGCGTGTAG    D12-E2     day 12               542                    449           5.719557                   1                  high_mito_5
+muc9284_CTTGCCCTGATA     D2-E2      day 2               758                    485           8.047493                   1                  high_mito_5
+muc9284_CGTATGCTACTT     D2-E2      day 2               499                    357           0.400802                   1               low_counts_500
+muc9284_GGGATTTCTGTC     D2-E2      day 2               491                    345           1.629328                   1               low_counts_500
+muc9284_TCGGCGGGCTGT     D2-E2      day 2               486                    318           0.000000                   1               low_counts_500
+muc9284_TAATCCAAGACA     D2-E2      day 2               478                    336           0.000000                   1               low_counts_500
+muc9284_AAACCCACACCC     D2-E2      day 2               454                    350           0.881057                   1               low_counts_500
+muc9284_CTGCAATCACCC     D2-E2      day 2               442                    345           0.678733                   1               low_counts_500
+muc9284_CTGCAGACCTCA     D2-E2      day 2               437                    327           1.372998                   1               low_counts_500
+muc9285_GCTGGGTCATTT    D10-E1     day 10               726                    496           8.539945                   1                  high_mito_5
+muc9286_ACTCCGACCAAG     D21-E     day 21               891                    626           7.856341                   1                  high_mito_5
+muc9288_CGCGTTCTCAGC    D13-E1     day 13               583                    266           0.000000                   1                low_genes_300
+muc9291_GTATCCTATCAA     D8-E2      day 8              1005                    638           8.656716                   1                  high_mito_5
+muc9294_CAGCCCTGTAGA    D12-E1     day 12               925                    431           8.108108                   1                  high_mito_5
+muc9279_GGCACCATGCCG    D54-E2     day 54               423                    265           0.472813                   2 low_counts_500;low_genes_300
+
+ANNOTATION SET COMPARISON
+----------------------------------------------------
+           group  cells
+     primary_ADI   2388
+ alternative_ADI   2417
+    intersection   2388
+    primary_only      0
+alternative_only     29
+
+ALTERNATIVE-ONLY CELL TYPE LABELS
+----------------------------------------------------
+     cell_type  number_of_cells
+ AT2 activated               25
+Club activated                3
+  MHC-II+ Club                1
+
+QC DISTRIBUTIONS BY ANNOTATION GROUP
+----------------------------------------------------
+                 raw_total_counts                                              raw_n_genes_by_counts                                           raw_pct_counts_mt                                                 
+                            count  median         mean          std  min   max                 count median        mean         std  min   max             count    median      mean       std      min       max
+annotation_group                                                                                                                                                                                                 
+ADI_by_both                  2388  1386.0  1684.396147  1087.387286  368  9589                  2388  861.0  942.687605  406.049110  265  3145              2388  0.784382  0.952738  0.907386  0.00000  8.909574
+alternative_only               29  1113.0  1258.103448   728.222020  532  3863                    29  634.0  726.827586  315.516817  289  1720                29  1.788991  1.727045  1.169863  0.15532  5.121294
+non_ADI_by_both             30142  1226.0  1577.914472  1183.956494  227  9998                 30142  629.0  728.244443  398.298667  201  3468             30142  0.863199  1.025967  0.892544  0.00000  9.843206
+
+ALTERNATIVE-ONLY CELLS FLAGGED IN PRIMARY QC TABLE
+----------------------------------------------------
+0 / 29
+
+INTERPRETATION
+----------------------------------------------------
+The primary ADI annotation is cell_type == 'Krt8+ ADI'.
+The alternative annotation is meta_celltype == 'Krt8 ADI'.
+Alternative-only cells are not automatically accepted as primary ADI.
+QC flags are diagnostic and do not establish biological invalidity.
+No filtering or modification of the source AnnData was performed.

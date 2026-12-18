@@ -1,0 +1,33 @@
+sample_id,n_cells,n_identifiers,n_time_points,identifiers,time_points
+D10-E1,1247,1,1,muc9285,day 10
+D10-E2,996,1,1,muc9293,day 10
+D11-E1,805,1,1,muc9277,day 11
+D11-E2,972,1,1,muc9268,day 11
+D12-E1,1067,1,1,muc9294,day 12
+D12-E2,797,1,1,muc9283,day 12
+D13-E1,1133,1,1,muc9288,day 13
+D13-E2,913,1,1,muc9296,day 13
+D15-E1,982,1,1,muc9280,day 15
+D15-E2,1273,1,1,muc9276,day 15
+D2-E1,1295,1,1,muc9274,day 2
+D2-E2,850,1,1,muc9284,day 2
+D21-E,2088,1,1,muc9286,day 21
+D28-E,48,1,1,muc9297,day 28
+D3-E1,1300,1,1,muc9292,day 3
+D3-E2,1165,1,1,muc9273,day 3
+D36-E1,1143,1,1,muc9281,day 36
+D36-E2,1089,1,1,muc9265,day 36
+D4-E1,1223,1,1,muc9275,day 4
+D4-E2,1392,1,1,muc9289,day 4
+D5-E1,1248,1,1,muc9278,day 5
+D5-E2,1156,1,1,muc9290,day 5
+D54-E2,879,1,1,muc9279,day 54
+D6-E1,882,1,1,muc9282,day 6
+D7-E1,728,1,1,muc9267,day 7
+D7-E2,774,1,1,muc9272,day 7
+D8-E1,598,1,1,muc9270,day 8
+D8-E2,595,1,1,muc9291,day 8
+D9-E1,685,1,1,muc9269,day 9
+D9-E2,860,1,1,muc9295,day 9
+NC-E1,1042,1,1,muc9271,d14_PBS
+NC-E2,1334,1,1,muc9287,d14_PBS

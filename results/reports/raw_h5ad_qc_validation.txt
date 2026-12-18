@@ -1,0 +1,97 @@
+=== 1. READ METADATA ===
+Metadata shape: (32559, 12)
+Columns: ['cell_barcode', 'umap_1', 'umap_2', 'identifier', 'sample_id', 'time_point', 'louvain_cluster', 'cell_type', 'meta_celltype', 'percent_mito', 'n_counts', 'n_genes']
+
+=== 2. READ RAW FEATURES ===
+Barcodes: 32559
+Genes: 24051
+Unique barcodes: 32559
+Unique genes: 24051
+
+=== 3. READ RAW COUNTS MATRIX ===
+Raw matrix shape: (32559, 24051)
+Raw matrix nnz: 24222960
+Raw total counts: min=227.0, median=1238.0, max=9998.0
+Raw detected genes: min=201, median=645.0, max=3468
+
+=== 4. READ H5AD ===
+H5AD shape: (32559, 18952)
+H5AD obs columns: ['CellType', 'n_genes', 'n_genes_by_counts', 'total_counts', 'total_counts_mt', 'pct_counts_mt', 'GFP_Status']
+
+=== 5. BARCODE ALIGNMENT ===
+Raw/meta exact barcode set match: True
+Raw/H5AD exact obs_name set match: True
+Common cells across all three sources: 32559
+
+=== 6. RAW COUNTS VS H5AD ===
+
+Raw row sums vs H5AD total_counts
+Compared cells: 32559
+Exact matches: 29335/32559
+Mean absolute difference: 0.12193249
+Maximum absolute difference: 16.00000000
+Pearson r: 1.000000
+Spearman rho: 1.000000
+
+Raw detected genes vs H5AD n_genes_by_counts
+Compared cells: 32559
+Exact matches: 29335/32559
+Mean absolute difference: 0.11637335
+Maximum absolute difference: 9.00000000
+Pearson r: 1.000000
+Spearman rho: 0.999999
+
+Raw detected genes vs H5AD n_genes
+Compared cells: 32559
+Exact matches: 32559/32559
+Mean absolute difference: 0.00000000
+Maximum absolute difference: 0.00000000
+Pearson r: 1.000000
+Spearman rho: 1.000000
+
+=== 7. RAW COUNTS VS CELLINFO ===
+
+Raw row sums vs metadata n_counts
+Compared cells: 32559
+Exact matches: 0/32559
+Mean absolute difference: 1405.11906179
+Maximum absolute difference: 9884.82888000
+Pearson r: -0.053277
+Spearman rho: 0.118736
+
+Raw detected genes vs metadata n_genes
+Compared cells: 32559
+Exact matches: 32559/32559
+Mean absolute difference: 0.00000000
+Maximum absolute difference: 0.00000000
+Pearson r: 1.000000
+Spearman rho: 1.000000
+
+=== 8. MITOCHONDRIAL GENES ===
+H5AD genes marked mitochondrial: 25
+Matched mitochondrial genes in raw matrix: 25
+Example matched genes: ['mt-Tl1', 'mt-Rnr2', 'mt-Co2', 'mt-Nd6', 'mt-Tf', 'mt-Co3', 'mt-Nd2', 'mt-Ts2', 'mt-Tp', 'mt-Atp6', 'mt-Tv', 'mt-Ti', 'mt-Tq', 'mt-Tm', 'mt-Co1', 'mt-Tl2', 'mt-Cytb', 'mt-Rnr1', 'mt-Nd3', 'mt-Ta']
+
+Raw mitochondrial percentage vs H5AD pct_counts_mt
+Compared cells: 32559
+Exact matches: 29600/32559
+Mean absolute difference: 0.00008491
+Maximum absolute difference: 0.02558451
+Pearson r: 1.000000
+Spearman rho: 1.000000
+
+Raw mitochondrial fraction vs metadata percent_mito
+Compared cells: 32559
+Exact matches: 32558/32559
+Mean absolute difference: 0.00000000
+Maximum absolute difference: 0.00013910
+Pearson r: 1.000000
+Spearman rho: 1.000000
+
+Raw mitochondrial percentage vs H5AD total_counts_mt
+Compared cells: 32559
+Exact matches: 32559/32559
+Mean absolute difference: 0.00000000
+Maximum absolute difference: 0.00000000
+Pearson r: 1.000000
+Spearman rho: 1.000000

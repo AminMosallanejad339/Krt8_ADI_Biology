@@ -1,0 +1,21 @@
+GSE311198 H5 AUDIT
+=================================================================
+Archive: /mnt/e/Projection/Krt8-ADI-Biology/data/raw/GSE311198/GSE311198_RAW.tar
+Archive size: 33,566,720 bytes
+Archive SHA256: 07560f5f99ee7e8668805f6bf010531fe81fcf241411cb9af4ee06002457bd41
+
+H5 files found: 1
+
+H5 FILE: GSM9320915_filtered_feature_bc_matrix.h5
+Size: 33,555,920 bytes
+SHA256: 62699817f0a60058e5c0afaa040a2b9d4da1a163fcfce7589a967161f398a285
+AnnData inspection failed: KeyError: "Unable to synchronously open object (object 'obs' doesn't exist)"
+
+HDF5 ROOT STRUCTURE:
+matrix: Group
+
+LIMITATIONS:
+- No expression analysis performed.
+- No normalization or filtering performed.
+- One GSM/SRA run does not establish biological replicate count.
+- EGFP group interpretation requires inspection of actual metadata.

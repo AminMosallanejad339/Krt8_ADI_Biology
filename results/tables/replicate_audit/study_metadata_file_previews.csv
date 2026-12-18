@@ -1,0 +1,13 @@
+file,preview
+backup_GSE141259/GSE141259_HighResolution_barcodes.txt.gz,"READ ERROR: Expected 6 fields in line 5, saw 8"
+backup_GSE141259/GSE141259_HighResolution_cellinfo.csv.gz,cell_barcode | umap_1 | umap_2 | identifier | sample_id | time_point | louvain_cluster | cell_type | meta_celltype | percent_mito | n_counts | n_genes
+backup_GSE141259/GSE141259_HighResolution_genes.txt.gz,"READ ERROR: Expected 5 fields in line 4, saw 6"
+backup_GSE141259/GSE141259_WholeLung_barcodes.txt.gz,muc4169_PBS_d14 | muc4169_PBS_d14.1 | CCATCCCGCCCG
+backup_GSE141259/GSE141259_WholeLung_cellinfo.csv.gz,Unnamed: 0 | nGene | nUMI | orig.ident | identifier | res.2 | grouping | cell.type | metacelltype | spline_cluster
+backup_GSE141259/GSE141259_WholeLung_genes.txt.gz,"READ ERROR: Expected 5 fields in line 6, saw 6"
+data/input/GSE141259_HighResolution_barcodes.txt.gz,"READ ERROR: Expected 6 fields in line 5, saw 8"
+data/input/GSE141259_HighResolution_cellinfo.csv.gz,cell_barcode | umap_1 | umap_2 | identifier | sample_id | time_point | louvain_cluster | cell_type | meta_celltype | percent_mito | n_counts | n_genes
+data/input/GSE141259_HighResolution_genes.txt.gz,"READ ERROR: Expected 5 fields in line 4, saw 6"
+data/input/GSE141259_WholeLung_barcodes.txt.gz,muc4169_PBS_d14 | muc4169_PBS_d14.1 | CCATCCCGCCCG
+data/input/GSE141259_WholeLung_cellinfo.csv.gz,Unnamed: 0 | nGene | nUMI | orig.ident | identifier | res.2 | grouping | cell.type | metacelltype | spline_cluster
+data/input/GSE141259_WholeLung_genes.txt.gz,"READ ERROR: Expected 5 fields in line 6, saw 6"

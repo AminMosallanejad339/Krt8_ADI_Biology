@@ -1,0 +1,10 @@
+Question,Decision,Reason
+Dataset role,Supporting/exploratory only,One audited GSM/BioSample; biological replication unresolved
+EGFP as ADI identity,Not justified,Limited EGFP/Sprr1a overlap; reporter identity is not definitive
+EGFP-negative as non-ADI,Not justified,Reporter-negative status does not establish absence of ADI identity
+Depth matching,Descriptive technical sensitivity analysis,Asymmetric eligibility and retention between groups
+Differential expression inference,Not justified currently,No verified independent biological replicate structure
+Independent validation of GSE141259,Not justified,Reporter and sample-level limitations prevent orthogonal validation
+Selected marker detection,Permitted descriptively,Cell-level detection rates can be reported with caveats
+Temporal inference,Not justified,Single audited GSM/BioSample and no temporal series established
+Proposal role,Supporting reporter-associated evidence,Contextual support only; not independent validation

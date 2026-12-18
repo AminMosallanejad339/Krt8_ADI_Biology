@@ -1,0 +1,20 @@
+GSE135893 AnnData build report
+================================
+AnnData shape: (114396, 33694)
+Nonzero entries: 267808114
+X dtype: int32
+X sparse format: csr
+Raw count minimum: 1
+Raw count maximum: 27987
+Raw count sum: 984606185
+Normalization applied: no
+QC filtering applied: no
+Separate counts layer: no; raw counts are stored in X
+
+[nCount_RNA comparison]
+Comparable metadata values: 114396
+Exact matches: 114396
+Exact match fraction: 1.0000
+
+Output: /mnt/e/Projection/Krt8-ADI-Biology/data/processed/GSE135893_annotated_raw_counts.h5ad
+Output size bytes: 623079177

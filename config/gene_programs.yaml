@@ -1,0 +1,34 @@
+mouse:
+  at1:
+    core: [Ager, Pdpn, Hopx, Aqp5, Cav1]
+    extended: [Clic5, Emp2, Igfbp2, Rtkn2, Gata6]
+  interferon:
+    core: [Isg15, Ifit1, Ifit3, Mx2, Stat1, Irf7]
+    extended: [Ifit2, Mx1, Oas1a, Oas1g, Rsad2, Usp18, Stat2, Ifitm3, Bst2, Gbp2, Gbp3]
+  maladaptive_remodeling:
+    core: [Ctgf, Itgb6, Areg, Hbegf, Edn1, Lgals3]
+    extended: [Mmp7, Serpine1, Timp1, Fn1, Cthrc1, Il11, Il11ra1]
+
+human:
+  at1:
+    core: [AGER, PDPN, HOPX, AQP5, CAV1]
+    extended: [CLIC5, EMP2, IGFBP2, RTKN2, GATA6]
+  interferon:
+    core: [ISG15, IFIT1, IFIT3, MX2, STAT1, IRF7]
+    extended: [IFIT2, MX1, RSAD2, USP18, STAT2, IFITM3, BST2, GBP2, GBP3]
+  maladaptive_remodeling:
+    core: [CTGF, ITGB6, AREG, HBEGF, EDN1, LGALS3]
+    extended: [MMP7, SERPINE1, TIMP1, FN1, CTHRC1, IL11, IL11RA]
+
+excluded_identity_context_genes:
+  - Krt8
+  - Krt18
+  - Krt19
+  - Cldn4
+  - Sprr1a
+
+notes:
+  - Core and extended signatures are analyzed separately.
+  - Identity/context genes are not used as independent evidence of program activity.
+  - Gene expression scores do not establish cell fate or successful regeneration.
+  - Mouse-specific genes are not automatically mapped to human orthologues.

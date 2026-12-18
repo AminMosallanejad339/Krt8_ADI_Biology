@@ -1,0 +1,16 @@
+sample_id,time_point,cell_type,n_cells
+D2-E1,day 2,AT2 activated,2
+D2-E2,day 2,AT2 activated,3
+D2-E2,day 2,Club activated,3
+D3-E1,day 3,AT2 activated,4
+D3-E2,day 3,AT2 activated,1
+D4-E1,day 4,AT2 activated,2
+D4-E2,day 4,AT2 activated,4
+D5-E2,day 5,AT2 activated,2
+D8-E1,day 8,AT2 activated,2
+D8-E2,day 8,AT2 activated,1
+D9-E1,day 9,MHC-II+ Club,1
+D10-E1,day 10,AT2 activated,1
+D11-E1,day 11,AT2 activated,1
+D11-E2,day 11,AT2 activated,1
+D12-E1,day 12,AT2 activated,1

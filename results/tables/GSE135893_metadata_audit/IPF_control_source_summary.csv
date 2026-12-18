@@ -1,0 +1,5 @@
+Sample_Source,Diagnosis,sample_name_n,orig_ident_n,cell_n,median_cells_per_sample
+DNA,Control,3,5,8359,2647.0
+NTI,IPF,5,8,17820,3313.0
+Vanderbilt,Control,7,7,23285,2552.0
+Vanderbilt,IPF,7,11,39862,3190.0

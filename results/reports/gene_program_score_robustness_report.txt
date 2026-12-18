@@ -1,0 +1,97 @@
+GENE PROGRAM SCORE ROBUSTNESS AUDIT
+=================================================================
+Cells: 2388
+Samples: 31
+
+CORE VS FULL AGREEMENT
+-----------------------------------------------------------------
+                          program  spearman_core_vs_full  p_value_descriptive_only  n_cells
+   AT1_differentiation_associated               0.778067              0.000000e+00     2388
+                   IFN_associated               0.514004             3.515940e-161     2388
+Maladaptive_remodeling_associated               0.950575              0.000000e+00     2388
+
+POOLED CELL-LEVEL CORRELATIONS
+-----------------------------------------------------------------
+       level                                      score_1                                      score_2  spearman_rho  p_value_descriptive_only    n
+pooled_cells    AT1_differentiation_associated_core_score    AT1_differentiation_associated_full_score      0.778067              0.000000e+00 2388
+pooled_cells    AT1_differentiation_associated_core_score                    IFN_associated_core_score      0.080955              7.480428e-05 2388
+pooled_cells    AT1_differentiation_associated_core_score                    IFN_associated_full_score      0.032100              1.168297e-01 2388
+pooled_cells    AT1_differentiation_associated_core_score Maladaptive_remodeling_associated_core_score      0.073947              2.984702e-04 2388
+pooled_cells    AT1_differentiation_associated_core_score Maladaptive_remodeling_associated_full_score      0.064944              1.496796e-03 2388
+pooled_cells    AT1_differentiation_associated_full_score                    IFN_associated_core_score      0.062379              2.290955e-03 2388
+pooled_cells    AT1_differentiation_associated_full_score                    IFN_associated_full_score      0.019730              3.351863e-01 2388
+pooled_cells    AT1_differentiation_associated_full_score Maladaptive_remodeling_associated_core_score      0.103767              3.737772e-07 2388
+pooled_cells    AT1_differentiation_associated_full_score Maladaptive_remodeling_associated_full_score      0.109278              8.632971e-08 2388
+pooled_cells                    IFN_associated_core_score                    IFN_associated_full_score      0.514004             3.515940e-161 2388
+pooled_cells                    IFN_associated_core_score Maladaptive_remodeling_associated_core_score     -0.026406              1.970784e-01 2388
+pooled_cells                    IFN_associated_core_score Maladaptive_remodeling_associated_full_score     -0.033810              9.857410e-02 2388
+pooled_cells                    IFN_associated_full_score Maladaptive_remodeling_associated_core_score     -0.058446              4.276226e-03 2388
+pooled_cells                    IFN_associated_full_score Maladaptive_remodeling_associated_full_score     -0.046908              2.188577e-02 2388
+pooled_cells Maladaptive_remodeling_associated_core_score Maladaptive_remodeling_associated_full_score      0.950575              0.000000e+00 2388
+
+WITHIN-SAMPLE CENTERED CELL-LEVEL CORRELATIONS
+-----------------------------------------------------------------
+                       level                                      score_1                                      score_2  spearman_rho  p_value_descriptive_only    n
+within_sample_centered_cells    AT1_differentiation_associated_core_score    AT1_differentiation_associated_full_score      0.784502              0.000000e+00 2388
+within_sample_centered_cells    AT1_differentiation_associated_core_score                    IFN_associated_core_score      0.062692              2.176833e-03 2388
+within_sample_centered_cells    AT1_differentiation_associated_core_score                    IFN_associated_full_score      0.022416              2.735343e-01 2388
+within_sample_centered_cells    AT1_differentiation_associated_core_score Maladaptive_remodeling_associated_core_score      0.076117              1.968193e-04 2388
+within_sample_centered_cells    AT1_differentiation_associated_core_score Maladaptive_remodeling_associated_full_score      0.063134              2.024322e-03 2388
+within_sample_centered_cells    AT1_differentiation_associated_full_score                    IFN_associated_core_score      0.068095              8.692333e-04 2388
+within_sample_centered_cells    AT1_differentiation_associated_full_score                    IFN_associated_full_score      0.020043              3.275689e-01 2388
+within_sample_centered_cells    AT1_differentiation_associated_full_score Maladaptive_remodeling_associated_core_score      0.103016              4.537637e-07 2388
+within_sample_centered_cells    AT1_differentiation_associated_full_score Maladaptive_remodeling_associated_full_score      0.096281              2.435084e-06 2388
+within_sample_centered_cells                    IFN_associated_core_score                    IFN_associated_full_score      0.533311             1.237098e-175 2388
+within_sample_centered_cells                    IFN_associated_core_score Maladaptive_remodeling_associated_core_score      0.020721              3.114695e-01 2388
+within_sample_centered_cells                    IFN_associated_core_score Maladaptive_remodeling_associated_full_score      0.016859              4.102399e-01 2388
+within_sample_centered_cells                    IFN_associated_full_score Maladaptive_remodeling_associated_core_score     -0.015260              4.560650e-01 2388
+within_sample_centered_cells                    IFN_associated_full_score Maladaptive_remodeling_associated_full_score     -0.006790              7.401508e-01 2388
+within_sample_centered_cells Maladaptive_remodeling_associated_core_score Maladaptive_remodeling_associated_full_score      0.950613              0.000000e+00 2388
+
+SAMPLE-LEVEL CORRELATIONS: ALL SAMPLES
+-----------------------------------------------------------------
+                     level                                             score_1                                             score_2  spearman_rho  p_value_descriptive_only  n
+sample_medians_all_samples    AT1_differentiation_associated_core_score_median    AT1_differentiation_associated_full_score_median      0.719758              5.024487e-06 31
+sample_medians_all_samples    AT1_differentiation_associated_core_score_median                    IFN_associated_core_score_median     -0.089516              6.320194e-01 31
+sample_medians_all_samples    AT1_differentiation_associated_core_score_median                    IFN_associated_full_score_median     -0.028226              8.801916e-01 31
+sample_medians_all_samples    AT1_differentiation_associated_core_score_median Maladaptive_remodeling_associated_core_score_median      0.287097              1.173551e-01 31
+sample_medians_all_samples    AT1_differentiation_associated_core_score_median Maladaptive_remodeling_associated_full_score_median      0.371371              3.969080e-02 31
+sample_medians_all_samples    AT1_differentiation_associated_full_score_median                    IFN_associated_core_score_median      0.002823              9.879766e-01 31
+sample_medians_all_samples    AT1_differentiation_associated_full_score_median                    IFN_associated_full_score_median      0.045565              8.077006e-01 31
+sample_medians_all_samples    AT1_differentiation_associated_full_score_median Maladaptive_remodeling_associated_core_score_median      0.137500              4.607444e-01 31
+sample_medians_all_samples    AT1_differentiation_associated_full_score_median Maladaptive_remodeling_associated_full_score_median      0.231452              2.102762e-01 31
+sample_medians_all_samples                    IFN_associated_core_score_median                    IFN_associated_full_score_median      0.525403              2.404159e-03 31
+sample_medians_all_samples                    IFN_associated_core_score_median Maladaptive_remodeling_associated_core_score_median     -0.376210              3.698803e-02 31
+sample_medians_all_samples                    IFN_associated_core_score_median Maladaptive_remodeling_associated_full_score_median     -0.345565              5.689922e-02 31
+sample_medians_all_samples                    IFN_associated_full_score_median Maladaptive_remodeling_associated_core_score_median     -0.234274              2.046115e-01 31
+sample_medians_all_samples                    IFN_associated_full_score_median Maladaptive_remodeling_associated_full_score_median     -0.178629              3.363228e-01 31
+sample_medians_all_samples Maladaptive_remodeling_associated_core_score_median Maladaptive_remodeling_associated_full_score_median      0.935887              1.133129e-14 31
+
+SAMPLE-LEVEL SENSITIVITY: n_ADI >= 20
+-----------------------------------------------------------------
+Samples retained descriptively: 26
+                           level                                             score_1                                             score_2  spearman_rho  p_value_descriptive_only  n
+sample_medians_at_least_20_cells    AT1_differentiation_associated_core_score_median    AT1_differentiation_associated_full_score_median      0.610256              9.312516e-04 26
+sample_medians_at_least_20_cells    AT1_differentiation_associated_core_score_median                    IFN_associated_core_score_median     -0.298462              1.386036e-01 26
+sample_medians_at_least_20_cells    AT1_differentiation_associated_core_score_median                    IFN_associated_full_score_median     -0.130940              5.237444e-01 26
+sample_medians_at_least_20_cells    AT1_differentiation_associated_core_score_median Maladaptive_remodeling_associated_core_score_median      0.371624              6.158029e-02 26
+sample_medians_at_least_20_cells    AT1_differentiation_associated_core_score_median Maladaptive_remodeling_associated_full_score_median      0.430427              2.816590e-02 26
+sample_medians_at_least_20_cells    AT1_differentiation_associated_full_score_median                    IFN_associated_core_score_median     -0.222564              2.744710e-01 26
+sample_medians_at_least_20_cells    AT1_differentiation_associated_full_score_median                    IFN_associated_full_score_median     -0.057094              7.817559e-01 26
+sample_medians_at_least_20_cells    AT1_differentiation_associated_full_score_median Maladaptive_remodeling_associated_core_score_median      0.078974              7.013588e-01 26
+sample_medians_at_least_20_cells    AT1_differentiation_associated_full_score_median Maladaptive_remodeling_associated_full_score_median      0.178803              3.821421e-01 26
+sample_medians_at_least_20_cells                    IFN_associated_core_score_median                    IFN_associated_full_score_median      0.531624              5.190052e-03 26
+sample_medians_at_least_20_cells                    IFN_associated_core_score_median Maladaptive_remodeling_associated_core_score_median     -0.683419              1.189379e-04 26
+sample_medians_at_least_20_cells                    IFN_associated_core_score_median Maladaptive_remodeling_associated_full_score_median     -0.604786              1.064733e-03 26
+sample_medians_at_least_20_cells                    IFN_associated_full_score_median Maladaptive_remodeling_associated_core_score_median     -0.496068              9.954840e-03 26
+sample_medians_at_least_20_cells                    IFN_associated_full_score_median Maladaptive_remodeling_associated_full_score_median     -0.414701              3.516252e-02 26
+sample_medians_at_least_20_cells Maladaptive_remodeling_associated_core_score_median Maladaptive_remodeling_associated_full_score_median      0.906325              1.854910e-10 26
+
+INTERPRETATION LIMITATIONS
+-----------------------------------------------------------------
+Correlations are descriptive, not causal.
+P-values are exploratory and are not used for confirmatory inference.
+Cell-level correlations do not represent independent biological replicates.
+Within-sample centering reduces between-sample mean differences.
+The >=20-cell subset is a sensitivity analysis, not a filtering decision.
+No cells were removed from the source or analysis AnnData.

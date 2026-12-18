@@ -1,0 +1,45 @@
+=== GENE OVERLAP ===
+Raw genes: 24051
+H5AD genes: 18952
+Shared genes: 18952
+Raw-only genes: 5099
+H5AD-only genes: 0
+Raw-only examples: ['0610040B09Rik', '1700006P19Rik', '1700010H22Rik', '1700016G14Rik', '1700017J07Rik', '1700018A14Rik', '1700022K14Rik', '1700029H14Rik', '1700067P10Rik', '1700122O11Rik', '1810041L15Rik', '4921518J05Rik', '4921522P10Rik', '4930426L09Rik', '4930463O16Rik', '4930533I22Rik', '4930556I23Rik', '4930558K02Rik', '4930578C19Rik', '4930593A02Rik', '4933406I18Rik', '5730446D14Rik', '5730596B20Rik', '7530416G11Rik', 'A230006K03Rik', 'AI838599', 'AU019990', 'Adam3', 'Adamts19', 'Apol6']
+H5AD-only examples: []
+
+=== COUNT COMPARISONS ===
+
+All raw genes vs H5AD total_counts
+Exact matches: 29335/32559
+Mean absolute difference: 0.12193249
+Median absolute difference: 0.00000000
+Maximum absolute difference: 16.00000000
+Difference quantiles: [0.0, 0.0, 0.0, 0.0, 16.0]
+
+Shared raw genes vs H5AD total_counts
+Exact matches: 32559/32559
+Mean absolute difference: 0.00000000
+Median absolute difference: 0.00000000
+Maximum absolute difference: 0.00000000
+Difference quantiles: [0.0, 0.0, 0.0, 0.0, 0.0]
+
+All raw genes vs H5AD n_genes_by_counts
+Exact matches: 29335/32559
+Mean absolute difference: 0.11637335
+Median absolute difference: 0.00000000
+Maximum absolute difference: 9.00000000
+Difference quantiles: [0.0, 0.0, 0.0, 0.0, 9.0]
+
+Shared raw genes vs H5AD n_genes_by_counts
+Exact matches: 32559/32559
+Mean absolute difference: 0.00000000
+Median absolute difference: 0.00000000
+Maximum absolute difference: 0.00000000
+Difference quantiles: [0.0, 0.0, 0.0, 0.0, 0.0]
+
+=== H5AD X REPRESENTATION ===
+Sampled X values: min=0.7466884851455688, median=1.6429001092910767, max=3.926936149597168
+Sampled X integer fraction: 0.000000
+uns log1p metadata: {}
+
+Cell-level table saved: /mnt/e/Projection/Krt8-ADI-Biology/results/tables/h5ad_count_differences_by_cell.csv

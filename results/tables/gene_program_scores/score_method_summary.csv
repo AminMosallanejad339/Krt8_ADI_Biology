@@ -1,0 +1,7 @@
+program,tier,score_name,n_genes,genes,mean_score,median_score,sd_score
+AT1_differentiation_associated,core,AT1_differentiation_associated_core_score,5,Ager;Pdpn;Hopx;Aqp5;Cav1,0.06458587135640548,-0.058867948407294785,0.4863207603851645
+AT1_differentiation_associated,full,AT1_differentiation_associated_full_score,10,Ager;Pdpn;Hopx;Aqp5;Cav1;Clic5;Emp2;Igfbp2;Rtkn2;Gata6,0.16450457643194094,0.0958517792713211,0.3739382892139583
+IFN_associated,core,IFN_associated_core_score,6,Isg15;Ifit1;Ifit3;Mx2;Stat1;Irf7,0.015742030823665962,-0.08686962319378877,0.30879638677165394
+IFN_associated,full,IFN_associated_full_score,17,Isg15;Ifit1;Ifit3;Mx2;Stat1;Irf7;Ifit2;Mx1;Oas1a;Oas1g;Rsad2;Usp18;Stat2;Ifitm3;Bst2;Gbp2;Gbp3,-0.017430591470706514,-0.08142659561306823,0.23970158984587095
+Maladaptive_remodeling_associated,core,Maladaptive_remodeling_associated_core_score,6,Ctgf;Itgb6;Areg;Hbegf;Edn1;Lgals3,0.46167580214477266,0.426163444519043,0.557609231381019
+Maladaptive_remodeling_associated,full,Maladaptive_remodeling_associated_full_score,13,Ctgf;Itgb6;Areg;Hbegf;Edn1;Lgals3;Mmp7;Serpine1;Timp1;Fn1;Cthrc1;Il11;Il11ra1,0.2523960495964336,0.23384876177861139,0.28458477896348083

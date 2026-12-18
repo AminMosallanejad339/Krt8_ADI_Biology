@@ -1,0 +1,65 @@
+GSE135893 H5AD independent validation
+======================================
+Shape: (114396, 33694)
+X format: csr
+X dtype: int32
+Unique cell barcodes: True
+Unique genes: True
+Nonzero entries: 267808114
+Total raw counts: 984606185
+Metadata barcode order exact: True
+nCount_RNA exact matches: 114396/114396
+nCount_RNA match fraction: 1.000000
+
+[Diagnosis counts]
+Diagnosis
+IPF            57682
+Control        31644
+NSIP            8638
+cHP             7535
+Sarcoidosis     4891
+ILD             4006
+
+[Population counts]
+population
+Immune         61393
+Epithelial     37325
+Endothelial    10446
+Mesenchymal     5232
+
+[Cell type counts]
+celltype
+Macrophages                       38928
+Ciliated                          14671
+AT2                                9311
+Endothelial Cells                  9243
+Monocytes                          6765
+T Cells                            6703
+SCGB3A2+                           3220
+MUC5B+                             2433
+NK Cells                           2322
+cDCs                               2132
+Basal                              2058
+Myofibroblasts                     1712
+Proliferating Macrophages          1563
+SCGB3A2+ SCGB1A1+                  1410
+Smooth Muscle Cells                1394
+Differentiating Ciliated           1362
+PLIN2+ Fibroblasts                 1287
+Lymphatic Endothelial Cells        1203
+Transitional AT2                   1160
+B Cells                             997
+AT1                                 771
+Mast Cells                          701
+Plasma Cells                        604
+Proliferating T Cells               490
+KRT5-/KRT17+                        485
+Fibroblasts                         427
+Proliferating Epithelial Cells      341
+Mesothelial Cells                   233
+pDCs                                188
+HAS1 High Fibroblasts               179
+MUC5AC+ High                        103
+
+[Provenance]
+{'cell_selection': 'barcodes present in supplied GEO metadata', 'geo_series': 'GSE135893', 'matrix_orientation_anndata': 'cells_by_genes', 'matrix_orientation_original': 'genes_by_barcodes', 'normalization_applied': False, 'qc_filtering_applied': False, 'raw_counts_preserved_in_X': True, 'separate_counts_layer': False}

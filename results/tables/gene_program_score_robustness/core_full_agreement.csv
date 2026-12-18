@@ -1,0 +1,4 @@
+program,spearman_core_vs_full,p_value_descriptive_only,n_cells
+AT1_differentiation_associated,0.7780669522761604,0.0,2388
+IFN_associated,0.5140038470763378,3.5159401057201453e-161,2388
+Maladaptive_remodeling_associated,0.9505745015599614,0.0,2388

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and the original GEO datasets."
+title: "Biology of Krt8+ Alveolar Differentiation Intermediate States Following Lung Injury"
+version: 1.0.0
+date-released: "2026-12-18"
+type: software
+license: MIT
+keywords:
+  - single-cell RNA sequencing
+  - lung injury
+  - Krt8
+  - alveolar differentiation intermediate
+  - pulmonary fibrosis
+  - AT1 differentiation
+  - interferon
+  - maladaptive remodeling
+repository-code: "https://github.com/REPLACE-WITH-USERNAME/REPLACE-WITH-REPOSITORY"

@@ -1,0 +1,20 @@
+project:
+  name: Krt8-ADI-Biology
+  discovery_dataset: GSE141259
+  supporting_dataset: GSE311198
+  human_context_dataset: GSE135893
+
+analysis:
+  random_seed: 42026
+  normalization_target_sum: 10000
+  log_transform: true
+  score_method: scanpy_score_genes
+  score_control_size: 50
+  score_bins: 25
+
+interpretation:
+  inferential_testing_performed: false
+  cell_fate_claims: false
+  pseudotime_is_hypothesis_generating: true
+  human_data_role: cross_species_context
+  reporter_dataset_role: exploratory_support

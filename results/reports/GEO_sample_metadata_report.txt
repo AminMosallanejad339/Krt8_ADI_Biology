@@ -1,0 +1,77 @@
+GSE141259 GEO SAMPLE METADATA AUDIT
+=================================================================
+
+Total GEO sample records: 60
+High Resolution records detected: 32
+
+AVAILABLE FIELDS:
+geo_accession
+title
+status
+submission_date
+last_update_date
+type
+channel_count
+source_name_ch1
+organism_ch1
+taxid_ch1
+characteristics_ch1
+molecule_ch1
+extract_protocol_ch1
+description
+data_processing
+platform_id
+contact_name
+contact_department
+contact_institute
+contact_address
+contact_city
+contact_zip/postal_code
+contact_country
+instrument_model
+library_selection
+library_source
+library_strategy
+relation
+supplementary_file_1
+series_id
+data_row_count
+
+HIGH RESOLUTION SAMPLE DETAILS:
+          geo_accession                 title muc_identifier                       source_name_ch1                                                                                      characteristics_ch1                 description                                                                                                               relation
+GSM4200035 | GSM4200035 hires_d36_1 [muc9265]        muc9265 high_resolution_Lung epithelium_day36 tissue: Lung epithelium | injury timecourse: day36 | experiment: high_resolution | number of cells: 1089 Drop-seq | MUC9265_S22_L007 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446376 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255519
+GSM4200036 | GSM4200036  hires_d7_1 [muc9267]        muc9267  high_resolution_Lung epithelium_day7   tissue: Lung epithelium | injury timecourse: day7 | experiment: high_resolution | number of cells: 728 Drop-seq | MUC9267_S24_L007 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446426 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255536
+GSM4200037 | GSM4200037 hires_d11_1 [muc9268]        muc9268 high_resolution_Lung epithelium_day11  tissue: Lung epithelium | injury timecourse: day11 | experiment: high_resolution | number of cells: 972 Drop-seq | MUC9268_S25_L007 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446425 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255537
+GSM4200038 | GSM4200038  hires_d9_1 [muc9269]        muc9269  high_resolution_Lung epithelium_day9   tissue: Lung epithelium | injury timecourse: day9 | experiment: high_resolution | number of cells: 686 Drop-seq | MUC9269_S26_L008 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446424 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255538
+GSM4200039 | GSM4200039  hires_d8_1 [muc9270]        muc9270  high_resolution_Lung epithelium_day8   tissue: Lung epithelium | injury timecourse: day8 | experiment: high_resolution | number of cells: 598 Drop-seq | MUC9270_S27_L008 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446423 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255539
+GSM4200040 | GSM4200040  hires_d0_1 [muc9271]        muc9271  high_resolution_Lung epithelium_day0  tissue: Lung epithelium | injury timecourse: day0 | experiment: high_resolution | number of cells: 1042 Drop-seq | MUC9271_S28_L008 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446422 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255540
+GSM4200041 | GSM4200041  hires_d7_2 [muc9272]        muc9272  high_resolution_Lung epithelium_day7   tissue: Lung epithelium | injury timecourse: day7 | experiment: high_resolution | number of cells: 774 Drop-seq | MUC9272_S29_L008 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446420 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255541
+GSM4200042 | GSM4200042  hires_d3_1 [muc9273]        muc9273  high_resolution_Lung epithelium_day3  tissue: Lung epithelium | injury timecourse: day3 | experiment: high_resolution | number of cells: 1165  Drop-seq | MUC9273_S1_L001 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446419 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255542
+GSM4200043 | GSM4200043  hires_d2_1 [muc9274]        muc9274  high_resolution_Lung epithelium_day2  tissue: Lung epithelium | injury timecourse: day2 | experiment: high_resolution | number of cells: 1295  Drop-seq | MUC9274_S2_L001 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446418 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255543
+GSM4200044 | GSM4200044  hires_d4_1 [muc9275]        muc9275  high_resolution_Lung epithelium_day4  tissue: Lung epithelium | injury timecourse: day4 | experiment: high_resolution | number of cells: 1223  Drop-seq | MUC9275_S3_L001 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446417 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255552
+GSM4200045 | GSM4200045 hires_d15_1 [muc9276]        muc9276 high_resolution_Lung epithelium_day15 tissue: Lung epithelium | injury timecourse: day15 | experiment: high_resolution | number of cells: 1273  Drop-seq | MUC9276_S4_L001 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446416 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255553
+GSM4200046 | GSM4200046 hires_d11_2 [muc9277]        muc9277 high_resolution_Lung epithelium_day11  tissue: Lung epithelium | injury timecourse: day11 | experiment: high_resolution | number of cells: 806  Drop-seq | MUC9277_S5_L002 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446415 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255554
+GSM4200047 | GSM4200047  hires_d5_1 [muc9278]        muc9278  high_resolution_Lung epithelium_day5  tissue: Lung epithelium | injury timecourse: day5 | experiment: high_resolution | number of cells: 1248  Drop-seq | MUC9278_S6_L002 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446413 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255555
+GSM4200048 | GSM4200048 hires_d54_1 [muc9279]        muc9279 high_resolution_Lung epithelium_day54  tissue: Lung epithelium | injury timecourse: day54 | experiment: high_resolution | number of cells: 879  Drop-seq | MUC9279_S7_L002 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446412 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255556
+GSM4200049 | GSM4200049 hires_d15_2 [muc9280]        muc9280 high_resolution_Lung epithelium_day15  tissue: Lung epithelium | injury timecourse: day15 | experiment: high_resolution | number of cells: 982  Drop-seq | MUC9280_S8_L003 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446410 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255557
+GSM4200050 | GSM4200050 hires_d36_2 [muc9281]        muc9281 high_resolution_Lung epithelium_day36 tissue: Lung epithelium | injury timecourse: day36 | experiment: high_resolution | number of cells: 1144  Drop-seq | MUC9281_S9_L003 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446409 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255558
+GSM4200051 | GSM4200051  hires_d6_1 [muc9282]        muc9282  high_resolution_Lung epithelium_day6   tissue: Lung epithelium | injury timecourse: day6 | experiment: high_resolution | number of cells: 882 Drop-seq | MUC9282_S10_L003 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446408 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255559
+GSM4200052 | GSM4200052 hires_d12_1 [muc9283]        muc9283 high_resolution_Lung epithelium_day12  tissue: Lung epithelium | injury timecourse: day12 | experiment: high_resolution | number of cells: 797 Drop-seq | MUC9283_S11_L003 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446406 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255528
+GSM4200053 | GSM4200053  hires_d2_2 [muc9284]        muc9284  high_resolution_Lung epithelium_day2   tissue: Lung epithelium | injury timecourse: day2 | experiment: high_resolution | number of cells: 850 Drop-seq | MUC9284_S12_L004 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446405 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255529
+GSM4200054 | GSM4200054 hires_d10_1 [muc9285]        muc9285 high_resolution_Lung epithelium_day10 tissue: Lung epithelium | injury timecourse: day10 | experiment: high_resolution | number of cells: 1247 Drop-seq | MUC9285_S13_L004 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446403 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255530
+GSM4200055 | GSM4200055 hires_d21_1 [muc9286]        muc9286 high_resolution_Lung epithelium_day21 tissue: Lung epithelium | injury timecourse: day21 | experiment: high_resolution | number of cells: 2088 Drop-seq | MUC9286_S14_L004 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446402 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255531
+GSM4200056 | GSM4200056  hires_d0_2 [muc9287]        muc9287  high_resolution_Lung epithelium_day0  tissue: Lung epithelium | injury timecourse: day0 | experiment: high_resolution | number of cells: 1334 Drop-seq | MUC9287_S15_L005 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446400 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255532
+GSM4200057 | GSM4200057 hires_d13_1 [muc9288]        muc9288 high_resolution_Lung epithelium_day13 tissue: Lung epithelium | injury timecourse: day13 | experiment: high_resolution | number of cells: 1133 Drop-seq | MUC9288_S16_L005 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446399 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255533
+GSM4200058 | GSM4200058  hires_d4_2 [muc9289]        muc9289  high_resolution_Lung epithelium_day4  tissue: Lung epithelium | injury timecourse: day4 | experiment: high_resolution | number of cells: 1392 Drop-seq | MUC9289_S17_L005 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446397 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255534
+GSM4200059 | GSM4200059  hires_d5_2 [muc9290]        muc9290  high_resolution_Lung epithelium_day5  tissue: Lung epithelium | injury timecourse: day5 | experiment: high_resolution | number of cells: 1156 Drop-seq | MUC9290_S18_L005 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446396 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255535
+GSM4200060 | GSM4200060  hires_d8_2 [muc9291]        muc9291  high_resolution_Lung epithelium_day8   tissue: Lung epithelium | injury timecourse: day8 | experiment: high_resolution | number of cells: 595  Drop-seq | MUC9291_S1_L001 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446395 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255560
+GSM4200061 | GSM4200061  hires_d3_2 [muc9292]        muc9292  high_resolution_Lung epithelium_day3  tissue: Lung epithelium | injury timecourse: day3 | experiment: high_resolution | number of cells: 1301  Drop-seq | MUC9292_S2_L001 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446394 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255561
+GSM4200062 | GSM4200062 hires_d10_2 [muc9293]        muc9293 high_resolution_Lung epithelium_day10  tissue: Lung epithelium | injury timecourse: day10 | experiment: high_resolution | number of cells: 996  Drop-seq | MUC9293_S3_L001 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446393 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255562
+GSM4200063 | GSM4200063 hires_d12_2 [muc9294]        muc9294 high_resolution_Lung epithelium_day12 tissue: Lung epithelium | injury timecourse: day12 | experiment: high_resolution | number of cells: 1067  Drop-seq | MUC9294_S4_L001 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446391 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255563
+GSM4200064 | GSM4200064  hires_d9_2 [muc9295]        muc9295  high_resolution_Lung epithelium_day9   tissue: Lung epithelium | injury timecourse: day9 | experiment: high_resolution | number of cells: 861  Drop-seq | MUC9295_S5_L002 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446390 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255564
+GSM4200065 | GSM4200065 hires_d13_2 [muc9296]        muc9296 high_resolution_Lung epithelium_day13  tissue: Lung epithelium | injury timecourse: day13 | experiment: high_resolution | number of cells: 913  Drop-seq | MUC9296_S6_L002 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446388 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255565
+GSM4200066 | GSM4200066 hires_d28_1 [muc9297]        muc9297 high_resolution_Lung epithelium_day28 tissue: Lung epithelium | injury timecourse: day28 | experiment: high_resolution | number of cells: 1552  Drop-seq | MUC9297_S7_L002 BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN13446387 | SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX7255566
+
+LIMITATION:
+A distinct GEO sample accession or library title does not by itself prove that samples came from independent animals.
+Animal-level independence must be supported by explicit study metadata or the original experimental documentation.

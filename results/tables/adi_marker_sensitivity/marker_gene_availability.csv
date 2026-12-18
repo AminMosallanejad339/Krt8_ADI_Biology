@@ -1,0 +1,16 @@
+panel,gene,available
+ADI_associated,Krt8,True
+ADI_associated,Krt18,True
+ADI_associated,Krt19,True
+ADI_associated,Cldn4,True
+ADI_associated,Sprr1a,True
+AT2,Sftpc,True
+AT2,Sftpb,True
+AT2,Abca3,True
+AT2,Napsa,True
+Club,Scgb1a1,True
+Club,Scgb3a1,True
+Club,Cyp2f2,True
+MHC_II,H2-Ab1,True
+MHC_II,H2-Aa,True
+MHC_II,Cd74,True

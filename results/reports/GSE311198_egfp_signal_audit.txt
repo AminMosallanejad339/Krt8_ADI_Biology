@@ -1,0 +1,69 @@
+GSE311198 EGFP SIGNAL AUDIT
+=================================================================
+Cells: 11,846
+Genes/features: 19,071
+Matrix type: csr_matrix
+Matrix dtype: float32
+Nonzero entries: 25,093,004
+
+RAW MATRIX CHECKS:
+All counts nonnegative: True
+All stored values integer-valued: True
+
+REPORTER AND IDENTITY DETECTION:
+EGFP-positive cells: 369 (3.11%)
+Sprr1a-positive cells: 30 (0.25%)
+Krt8-positive cells: 794 (6.70%)
+
+EGFP x SPRR1A OVERLAP:
+Sprr1a_positive  False  True 
+EGFP_positive                
+False            11454     23
+True               362      7
+
+GROUP SUMMARY:
+                   group  n_cells  median_total_counts  median_detected_genes  EGFP_detection_rate  Sprr1a_detection_rate  Krt8_detection_rate  Krt18_detection_rate  Krt19_detection_rate  Cldn4_detection_rate  Ager_detection_rate  Pdpn_detection_rate  Hopx_detection_rate  Aqp5_detection_rate  Cav1_detection_rate  Isg15_detection_rate  Ifit1_detection_rate  Ifit3_detection_rate  Stat1_detection_rate  Irf7_detection_rate  Itgb6_detection_rate  Areg_detection_rate  Hbegf_detection_rate  Edn1_detection_rate  Lgals3_detection_rate  Mmp7_detection_rate  Serpine1_detection_rate  Timp1_detection_rate  Fn1_detection_rate  Cthrc1_detection_rate  Il11_detection_rate
+               All_cells    11846               2304.0                 1480.0             0.031150               0.002533             0.067027              0.058416              0.108307              0.012325             0.101300             0.131521             0.239659             0.046176             0.185463              0.158112              0.049975              0.076735              0.524143             0.201081              0.017474             0.057488              0.036806             0.018234               0.433817             0.000084                 0.113203              0.081884            0.318335               0.007935             0.004474
+           EGFP_positive      369              12852.0                 4099.0             1.000000               0.018970             0.441734              0.414634              0.523035              0.105691             0.482385             0.360434             0.325203             0.355014             0.376694              0.355014              0.119241              0.130081              0.658537             0.338753              0.149051             0.252033              0.151762             0.021680               0.785908             0.000000                 0.349593              0.113821            0.536585               0.040650             0.021680
+           EGFP_negative    11477               2224.0                 1446.0             0.000000               0.002004             0.054980              0.046963              0.094973              0.009323             0.089048             0.124161             0.236909             0.036246             0.179315              0.151782              0.047748              0.075020              0.519822             0.196654              0.013244             0.051233              0.033110             0.018123               0.422497             0.000087                 0.105603              0.080857            0.311318               0.006883             0.003921
+         Sprr1a_positive       30               8514.0                 3367.5             0.233333               1.000000             0.600000              0.600000              0.466667              0.300000             0.566667             0.566667             0.533333             0.500000             0.400000              0.466667              0.133333              0.233333              0.800000             0.333333              0.300000             0.233333              0.300000             0.133333               0.833333             0.000000                 0.233333              0.100000            0.433333               0.000000             0.066667
+EGFP_and_Sprr1a_positive        7               6918.0                 3501.0             1.000000               1.000000             1.000000              1.000000              0.857143              0.714286             0.714286             0.714286             0.571429             1.000000             0.571429              1.000000              0.428571              0.428571              0.857143             0.714286              0.428571             0.142857              0.571429             0.285714               1.000000             0.000000                 0.428571              0.000000            0.571429               0.000000             0.285714
+
+FEATURE MAPPING:
+   query feature_name            gene_id    feature_type  matrix_index
+    EGFP         EGFP               EGFP Gene Expression         19070
+  Sprr1a       Sprr1a ENSMUSG00000050359 Gene Expression         13825
+    Krt8         Krt8 ENSMUSG00000049382 Gene Expression         13590
+   Krt18        Krt18 ENSMUSG00000023043 Gene Expression          3862
+   Krt19        Krt19 ENSMUSG00000020911 Gene Expression          2696
+   Cldn4        Cldn4 ENSMUSG00000047501 Gene Expression         13148
+    Ager         Ager ENSMUSG00000015452 Gene Expression          1527
+    Pdpn         Pdpn ENSMUSG00000028583 Gene Expression          6471
+    Hopx         Hopx ENSMUSG00000059325 Gene Expression         15370
+    Aqp5         Aqp5 ENSMUSG00000044217 Gene Expression         12381
+    Cav1         Cav1 ENSMUSG00000007655 Gene Expression          1077
+   Isg15        Isg15 ENSMUSG00000035692 Gene Expression          9632
+   Ifit1        Ifit1 ENSMUSG00000034459 Gene Expression          9229
+   Ifit3        Ifit3 ENSMUSG00000074896 Gene Expression         17445
+   Stat1        Stat1 ENSMUSG00000026104 Gene Expression          5112
+    Irf7         Irf7 ENSMUSG00000025498 Gene Expression          4850
+   Itgb6        Itgb6 ENSMUSG00000026971 Gene Expression          5608
+    Areg         Areg ENSMUSG00000029378 Gene Expression          6940
+   Hbegf        Hbegf ENSMUSG00000024486 Gene Expression          4311
+    Edn1         Edn1 ENSMUSG00000021367 Gene Expression          2935
+  Lgals3       Lgals3 ENSMUSG00000050335 Gene Expression         13821
+    Mmp7         Mmp7 ENSMUSG00000018623 Gene Expression          1881
+Serpine1     Serpine1 ENSMUSG00000037411 Gene Expression         10191
+   Timp1        Timp1 ENSMUSG00000001131 Gene Expression           194
+     Fn1          Fn1 ENSMUSG00000026193 Gene Expression          5162
+  Cthrc1       Cthrc1 ENSMUSG00000054196 Gene Expression         14540
+    Il11         Il11 ENSMUSG00000004371 Gene Expression           683
+
+INTERPRETATION LIMITATIONS:
+- EGFP detection is not automatically equivalent to validated cell sorting.
+- EGFP-negative cells are not necessarily non-ADI cells.
+- Sprr1a expression is not an independent validation of ADI identity.
+- Co-detection does not establish lineage or cell fate.
+- No biological replicate-level inference is possible from this matrix alone.
+- Correlations and p-values are descriptive, not confirmatory.
+- No normalization, filtering, scoring, or integration performed.

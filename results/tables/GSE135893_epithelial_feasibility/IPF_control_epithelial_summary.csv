@@ -1,0 +1,5 @@
+Diagnosis,Sample_Source,patients,total_cells,epithelial_cells,patients_with_epithelial,patients_with_transitional_AT2,transitional_AT2_cells,AT2_cells,AT1_cells
+Control,DNA,3,8359,2831,3,3,71,2293,171
+Control,Vanderbilt,7,23285,5599,7,7,372,2100,301
+IPF,NTI,5,17820,2370,5,4,19,147,14
+IPF,Vanderbilt,7,39862,22521,7,7,562,3078,82

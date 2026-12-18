@@ -1,0 +1,57 @@
+GSE141259 BIOSAMPLE AUDIT — RETRIEVAL RETRY
+============================================================
+Input accessions: 32
+Retrieved records: 32
+Missing records: 0
+Total attributes: 160
+
+Records with possible identity fields: 0
+Records with possible replicate fields: 0
+Records with possible pooling fields: 0
+
+MISSING ACCESSIONS:
+None
+
+FETCH STATUS:
+SAMN13446376: found / retrieved 
+SAMN13446387: found / retrieved 
+SAMN13446388: found / retrieved 
+SAMN13446390: found / retrieved 
+SAMN13446391: found / retrieved 
+SAMN13446393: found / retrieved 
+SAMN13446394: found / retrieved 
+SAMN13446395: found / retrieved 
+SAMN13446396: found / retrieved 
+SAMN13446397: found / retrieved 
+SAMN13446399: found / retrieved 
+SAMN13446400: found / retrieved 
+SAMN13446402: found / retrieved 
+SAMN13446403: found / retrieved 
+SAMN13446405: found / retrieved 
+SAMN13446406: found / retrieved 
+SAMN13446408: found / retrieved 
+SAMN13446409: found / retrieved 
+SAMN13446410: found / retrieved 
+SAMN13446412: found / retrieved 
+SAMN13446413: found / retrieved 
+SAMN13446415: found / retrieved 
+SAMN13446416: found / retrieved 
+SAMN13446417: found / retrieved 
+SAMN13446418: found / retrieved 
+SAMN13446419: found / retrieved 
+SAMN13446420: found / retrieved 
+SAMN13446422: found / retrieved 
+SAMN13446423: found / retrieved 
+SAMN13446424: found / retrieved 
+SAMN13446425: found / retrieved 
+SAMN13446426: found / retrieved 
+
+IMPORTANT:
+A unique BioSample accession does not establish animal-level
+biological independence. Candidate fields require manual review.
+No expression data were modified and no cells were filtered.
+
+Summary CSV: /mnt/e/Projection/Krt8-ADI-Biology/results/tables/replicate_audit/biosample_summary.csv
+Attributes CSV: /mnt/e/Projection/Krt8-ADI-Biology/results/tables/replicate_audit/biosample_all_attributes.csv
+Fetch status CSV: /mnt/e/Projection/Krt8-ADI-Biology/results/tables/replicate_audit/biosample_fetch_status.csv
+Combined XML: /mnt/e/Projection/Krt8-ADI-Biology/data/raw/geo_official_audit/GSE141259_biosample_metadata.xml

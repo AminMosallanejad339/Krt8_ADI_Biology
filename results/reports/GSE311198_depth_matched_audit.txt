@@ -1,0 +1,52 @@
+GSE311198 DEPTH-MATCHED AUDIT
+=================================================================
+Original cells: 11,846
+Target counts per cell: 2,000
+Eligible cells: 6,510
+EGFP-positive eligible cells: 333
+EGFP-negative eligible cells: 6,177
+Repeats: 20
+Random seed: 42026
+
+CELL RETENTION:
+        group  original_n  eligible_n  retained_fraction
+EGFP_positive         369         333           0.902439
+EGFP_negative       11477        6177           0.538207
+
+DEPTH-MATCHED GENE DETECTION SUMMARY:
+    gene  EGFP_positive_mean  EGFP_positive_sd  EGFP_negative_mean  EGFP_negative_sd  difference_mean  difference_sd
+    Ager            0.416366          0.006556            0.083592          0.001492         0.332774       0.006595
+    Aqp5            0.142643          0.015328            0.028169          0.001532         0.114474       0.014995
+    Areg            0.108559          0.011539            0.037947          0.001385         0.070611       0.011625
+    Cav1            0.148949          0.015479            0.161867          0.002786        -0.012918       0.016554
+   Cldn4            0.040090          0.007111            0.005205          0.000655         0.034885       0.007001
+  Cthrc1            0.006006          0.004673            0.003772          0.000644         0.002234       0.004612
+    Edn1            0.005255          0.004002            0.013024          0.000710        -0.007769       0.003922
+     Fn1            0.430030          0.009821            0.339202          0.001793         0.090828       0.010126
+   Hbegf            0.036486          0.006699            0.018537          0.001225         0.017950       0.007333
+    Hopx            0.115616          0.013377            0.163162          0.003444        -0.047546       0.012365
+   Ifit1            0.033183          0.004820            0.025182          0.001265         0.008001       0.004835
+   Ifit3            0.043393          0.006783            0.044779          0.002242        -0.001386       0.007160
+    Il11            0.004354          0.002061            0.001538          0.000388         0.002816       0.002210
+    Irf7            0.118168          0.014095            0.127287          0.003554        -0.009119       0.014262
+   Isg15            0.123273          0.012609            0.095556          0.002390         0.027717       0.013221
+   Itgb6            0.033934          0.007861            0.008621          0.000722         0.025313       0.007629
+   Krt18            0.183634          0.017354            0.034062          0.001452         0.149572       0.017665
+   Krt19            0.356607          0.014348            0.103570          0.001658         0.253037       0.014393
+    Krt8            0.257658          0.020796            0.048899          0.001387         0.208759       0.021172
+  Lgals3            0.601502          0.013644            0.470406          0.002944         0.131095       0.013084
+    Mmp7            0.000000          0.000000            0.000089          0.000083        -0.000089       0.000083
+    Pdpn            0.119820          0.008488            0.097814          0.002383         0.022005       0.008953
+Serpine1            0.145946          0.014399            0.082289          0.001691         0.063657       0.014005
+  Sprr1a            0.012763          0.001652            0.001060          0.000178         0.011702       0.001688
+   Stat1            0.313213          0.021766            0.382492          0.004187        -0.069278       0.022200
+   Timp1            0.035586          0.006839            0.054792          0.001547        -0.019206       0.007626
+
+INTERPRETATION:
+- Positive differences indicate higher detection in EGFP-positive cells.
+- Negative differences indicate higher detection in EGFP-negative cells.
+- Values are averaged across repeated stochastic downsampling.
+- This is a technical depth-sensitivity analysis, not biological replication.
+- Restriction to cells with >=2,000 original counts changes the analyzed population.
+- EGFP positivity remains an operational reporter definition.
+- No normalization, module scoring, integration, or inferential testing performed.

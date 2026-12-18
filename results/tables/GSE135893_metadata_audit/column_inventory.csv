@@ -1,0 +1,15 @@
+column,dtype,missing_n,missing_pct,unique_n
+Unnamed: 0,object,0,0.0,114396
+orig.ident,object,0,0.0,43
+nCount_RNA,int64,0,0.0,23390
+nFeature_RNA,int64,0,0.0,5256
+Diagnosis,object,0,0.0,6
+Sample_Name,object,0,0.0,30
+Sample_Source,object,0,0.0,3
+Status,object,0,0.0,2
+percent.mt,float64,0,0.0,108618
+nCount_SCT,int64,0,0.0,4353
+nFeature_SCT,int64,0,0.0,3558
+seurat_clusters,int64,0,0.0,35
+population,object,0,0.0,4
+celltype,object,0,0.0,31

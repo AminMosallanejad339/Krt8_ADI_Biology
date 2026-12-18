@@ -1,0 +1,110 @@
+ALTERNATIVE-ONLY ADI MARKER INSPECTION
+================================================
+
+Primary ADI cells: 2388
+Alternative ADI cells: 2417
+Shared cells: 2388
+Alternative-only cells: 29
+
+MARKER AVAILABILITY
+------------------------------------------------
+         panel    gene  available
+ADI_associated    Krt8       True
+ADI_associated   Krt18       True
+ADI_associated   Krt19       True
+ADI_associated   Cldn4       True
+ADI_associated  Sprr1a       True
+           AT2   Sftpc       True
+           AT2   Sftpb       True
+           AT2   Abca3       True
+           AT2   Napsa       True
+          Club Scgb1a1       True
+          Club Scgb3a1       True
+          Club  Cyp2f2       True
+        MHC_II  H2-Ab1       True
+        MHC_II   H2-Aa       True
+        MHC_II    Cd74       True
+
+ALTERNATIVE-ONLY ORIGINAL ANNOTATIONS
+------------------------------------------------
+original_cell_type  n_cells
+     AT2 activated       25
+    Club activated        3
+      MHC-II+ Club        1
+
+ALTERNATIVE-ONLY CELLS BY SAMPLE
+------------------------------------------------
+sample_id time_point      cell_type  n_cells
+    D2-E1      day 2  AT2 activated        2
+    D2-E2      day 2  AT2 activated        3
+    D2-E2      day 2 Club activated        3
+    D3-E1      day 3  AT2 activated        4
+    D3-E2      day 3  AT2 activated        1
+    D4-E1      day 4  AT2 activated        2
+    D4-E2      day 4  AT2 activated        4
+    D5-E2      day 5  AT2 activated        2
+    D8-E1      day 8  AT2 activated        2
+    D8-E2      day 8  AT2 activated        1
+    D9-E1      day 9   MHC-II+ Club        1
+   D10-E1     day 10  AT2 activated        1
+   D11-E1     day 11  AT2 activated        1
+   D11-E2     day 11  AT2 activated        1
+   D12-E1     day 12  AT2 activated        1
+
+MARKER EXPRESSION SUMMARY
+------------------------------------------------
+comparison_group  n_cells    gene  cells_detected  percent_detected  mean_raw_counts_per_cell  median_raw_counts_per_cell  mean_counts_among_detected
+      ADI_shared     2388    Krt8            1600         67.001675                  2.502094                         1.0                    3.734375
+      ADI_shared     2388   Krt18            1879         78.685092                  4.165410                         2.0                    5.293773
+      ADI_shared     2388   Krt19            1117         46.775544                  1.492044                         0.0                    3.189794
+      ADI_shared     2388   Cldn4             896         37.520938                  0.778476                         0.0                    2.074777
+      ADI_shared     2388  Sprr1a             675         28.266332                  2.778476                         0.0                    9.829630
+      ADI_shared     2388   Sftpc             240         10.050251                 10.002094                         0.0                   99.520833
+      ADI_shared     2388   Sftpb             297         12.437186                  1.121022                         0.0                    9.013468
+      ADI_shared     2388   Abca3             169          7.077052                  0.084590                         0.0                    1.195266
+      ADI_shared     2388   Napsa             290         12.144054                  0.288107                         0.0                    2.372414
+      ADI_shared     2388 Scgb1a1             109          4.564489                  9.121859                         0.0                  199.844037
+      ADI_shared     2388 Scgb3a1              48          2.010050                  0.040620                         0.0                    2.020833
+      ADI_shared     2388  Cyp2f2             123          5.150754                  0.188023                         0.0                    3.650407
+      ADI_shared     2388  H2-Ab1              86          3.601340                  0.234087                         0.0                    6.500000
+      ADI_shared     2388   H2-Aa              94          3.936348                  0.169598                         0.0                    4.308511
+      ADI_shared     2388    Cd74             274         11.474037                  0.523869                         0.0                    4.565693
+alternative_only       29    Krt8               9         31.034483                  0.827586                         0.0                    2.666667
+alternative_only       29   Krt18              14         48.275862                  1.344828                         0.0                    2.785714
+alternative_only       29   Krt19               4         13.793103                  0.172414                         0.0                    1.250000
+alternative_only       29   Cldn4               4         13.793103                  0.137931                         0.0                    1.000000
+alternative_only       29  Sprr1a               3         10.344828                  0.344828                         0.0                    3.333333
+alternative_only       29   Sftpc              11         37.931034                 57.896552                         0.0                  152.636364
+alternative_only       29   Sftpb              14         48.275862                  6.793103                         0.0                   14.071429
+alternative_only       29   Abca3               6         20.689655                  0.241379                         0.0                    1.166667
+alternative_only       29   Napsa              10         34.482759                  1.379310                         0.0                    4.000000
+alternative_only       29 Scgb1a1               2          6.896552                 10.724138                         0.0                  155.500000
+alternative_only       29 Scgb3a1               3         10.344828                  0.103448                         0.0                    1.000000
+alternative_only       29  Cyp2f2               3         10.344828                  0.241379                         0.0                    2.333333
+alternative_only       29  H2-Ab1               1          3.448276                  0.068966                         0.0                    2.000000
+alternative_only       29   H2-Aa               4         13.793103                  0.379310                         0.0                    2.750000
+alternative_only       29    Cd74               9         31.034483                  1.068966                         0.0                    3.444444
+ non_ADI_by_both    30142    Krt8            9122         30.263420                  0.577898                         0.0                    1.909559
+ non_ADI_by_both    30142   Krt18            9250         30.688076                  0.635625                         0.0                    2.071243
+ non_ADI_by_both    30142   Krt19            7083         23.498772                  0.462577                         0.0                    1.968516
+ non_ADI_by_both    30142   Cldn4             953          3.161701                  0.037224                         0.0                    1.177335
+ non_ADI_by_both    30142  Sprr1a             594          1.970672                  0.073087                         0.0                    3.708754
+ non_ADI_by_both    30142   Sftpc           15522         51.496251                112.178588                        41.0                  217.838358
+ non_ADI_by_both    30142   Sftpb           18462         61.250083                  8.738770                         5.0                   14.267360
+ non_ADI_by_both    30142   Abca3            8307         27.559551                  0.437297                         0.0                    1.586734
+ non_ADI_by_both    30142   Napsa           12950         42.963307                  1.843607                         0.0                    4.291120
+ non_ADI_by_both    30142 Scgb1a1            8664         28.743945                201.793610                         0.0                  702.038666
+ non_ADI_by_both    30142 Scgb3a1            3114         10.331099                  6.467952                         0.0                   62.606615
+ non_ADI_by_both    30142  Cyp2f2           11554         38.331896                  3.764282                         0.0                    9.820235
+ non_ADI_by_both    30142  H2-Ab1            3248         10.775662                  0.729016                         0.0                    6.765394
+ non_ADI_by_both    30142   H2-Aa            4133         13.711764                  0.592462                         0.0                    4.320832
+ non_ADI_by_both    30142    Cd74            5945         19.723310                  0.864740                         0.0                    4.384357
+
+LIMITATIONS
+------------------------------------------------
+Expression values are raw counts; no normalization was performed.
+This is a descriptive marker inspection, not a differential-expression test.
+The 29 alternative-only cells are a small group.
+Marker expression alone does not establish cell identity or fate.
+ADI-associated genes are not independent proof of ADI identity.
+No cells were filtered and the source AnnData was not modified.

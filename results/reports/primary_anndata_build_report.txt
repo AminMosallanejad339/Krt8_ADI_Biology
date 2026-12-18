@@ -1,0 +1,21 @@
+=== PRIMARY ANNData BUILD ===
+Barcodes: 32559
+Genes: 24051
+Metadata shape: (32559, 11)
+Metadata barcode order aligned.
+Reading raw Matrix Market matrix...
+Raw matrix shape: (32559, 24051)
+Nonzero entries: 24222960
+Matrix dtype: int32
+Calculating raw-derived QC metrics...
+Reading mitochondrial gene annotation...
+Mitochondrial genes: 25
+AnnData shape: (32559, 24051)
+Observation columns: ['umap_1', 'umap_2', 'identifier', 'sample_id', 'time_point', 'louvain_cluster', 'cell_type', 'meta_celltype', 'percent_mito', 'n_counts', 'n_genes', 'raw_total_counts', 'raw_n_genes_by_counts', 'raw_total_counts_mt', 'raw_pct_counts_mt']
+Variable columns: ['mt']
+Layers: ['counts']
+Writing temporary file: data/processed/GSE141259_primary_raw.tmp.h5ad
+Reopening temporary file for independent validation...
+VALIDATION: PASSED
+FINAL OUTPUT: /mnt/e/Projection/Krt8-ADI-Biology/data/processed/GSE141259_primary_raw.h5ad
+File size: 108.36 MB

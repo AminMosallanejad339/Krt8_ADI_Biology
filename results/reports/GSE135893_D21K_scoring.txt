@@ -1,0 +1,39 @@
+GSE135893 D21-K human epithelial program scoring
+==========================================================
+Input: data/processed/GSE135893_annotated_raw_counts.h5ad
+Selected epithelial cells: 28120
+Selected genes: 17
+Sample counts: {'Control': 7, 'IPF': 7}
+
+Normalization: total-count normalization to 10,000, followed by log1p.
+Scoring: Scanpy score_genes; ctrl_size=50, n_bins=25, random_state=42026.
+Primary comparison: Vanderbilt IPF versus Vanderbilt Control.
+Sample_Name is a provisional sample-level unit.
+No cell-level inferential testing was performed.
+Scores are transcriptional summaries, not direct measures of cell fate or pathway activity.
+
+[Sample-level scores]
+Sample_Name Diagnosis Sample_Source  n_epithelial_cells  n_libraries  AT1_core_median  AT1_core_mean  IFN_core_median  IFN_core_mean  Remodeling_core_median  Remodeling_core_mean
+     VUHD65   Control    Vanderbilt                1109            1        -0.150901      -0.011787        -0.053951      -0.024163                0.054539              0.065614
+     VUHD66   Control    Vanderbilt                1817            1        -0.197670      -0.046129        -0.021556       0.027859                0.154071              0.174539
+     VUHD67   Control    Vanderbilt                1912            1         0.502682       0.649402        -0.052361      -0.011064                0.094938              0.130450
+     VUHD68   Control    Vanderbilt                 117            1         0.216011       0.250326        -0.060555      -0.004633                0.111934              0.157771
+     VUHD69   Control    Vanderbilt                  30            1        -0.029507       0.201376        -0.096363      -0.077844                0.112817              0.125321
+     VUHD70   Control    Vanderbilt                 406            1        -0.467864      -0.146051        -0.028853       0.002431                0.126697              0.144618
+    VUHD071   Control    Vanderbilt                 208            1         0.224659       0.173047        -0.049177       0.000513                0.144717              0.155206
+    VUILD53       IPF    Vanderbilt                 479            1        -0.258710      -0.104928        -0.062182       0.007764                0.406373              0.421327
+    VUILD59       IPF    Vanderbilt                5912            2         0.211537       0.254795        -0.052094       0.001004                0.157044              0.179676
+    VUILD60       IPF    Vanderbilt                6195            2        -0.410593      -0.224359        -0.048215      -0.010074                0.079136              0.097959
+    VUILD61       IPF    Vanderbilt                6434            2        -0.449524      -0.224699        -0.027502       0.008012                0.141588              0.153939
+    VUILD63       IPF    Vanderbilt                 407            1        -0.122429      -0.037426        -0.047040      -0.001091                0.082651              0.110982
+    VUILD64       IPF    Vanderbilt                1163            1         0.109590       0.080199        -0.055802       0.018398                0.402306              0.432915
+    VUILD65       IPF    Vanderbilt                1931            2         0.070115       0.061328        -0.063354      -0.022425                0.167398              0.206534
+
+[Descriptive group summary]
+Diagnosis         program  n_samples  median_of_sample_medians  mean_of_sample_medians  min_sample_median  max_sample_median
+  Control        AT1_core          7                 -0.029507                0.013916          -0.467864           0.502682
+  Control        IFN_core          7                 -0.052361               -0.051831          -0.096363          -0.021556
+  Control Remodeling_core          7                  0.112817                0.114245           0.054539           0.154071
+      IPF        AT1_core          7                 -0.122429               -0.121431          -0.449524           0.211537
+      IPF        IFN_core          7                 -0.052094               -0.050884          -0.063354          -0.027502
+      IPF Remodeling_core          7                  0.157044                0.205214           0.079136           0.406373

@@ -1,0 +1,13 @@
+file,extension,size_bytes
+backup_GSE141259/GSE141259_HighResolution_barcodes.txt.gz,.txt.gz,171842
+backup_GSE141259/GSE141259_HighResolution_cellinfo.csv.gz,.csv.gz,1424472
+backup_GSE141259/GSE141259_HighResolution_genes.txt.gz,.txt.gz,70000
+backup_GSE141259/GSE141259_WholeLung_barcodes.txt.gz,.txt.gz,155204
+backup_GSE141259/GSE141259_WholeLung_cellinfo.csv.gz,.csv.gz,383214
+backup_GSE141259/GSE141259_WholeLung_genes.txt.gz,.txt.gz,68512
+data/input/GSE141259_HighResolution_barcodes.txt.gz,.txt.gz,171842
+data/input/GSE141259_HighResolution_cellinfo.csv.gz,.csv.gz,1424472
+data/input/GSE141259_HighResolution_genes.txt.gz,.txt.gz,70000
+data/input/GSE141259_WholeLung_barcodes.txt.gz,.txt.gz,155204
+data/input/GSE141259_WholeLung_cellinfo.csv.gz,.csv.gz,383214
+data/input/GSE141259_WholeLung_genes.txt.gz,.txt.gz,68512

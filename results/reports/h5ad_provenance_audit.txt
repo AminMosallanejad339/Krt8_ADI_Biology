@@ -1,0 +1,54 @@
+
+================================================================================
+FILE: /mnt/e/Projection/scRNAseq-egfp-krt8-adi/data/processed/adata_tulane_normalized.h5ad
+
+Shape: (32559, 18952)
+X type: _CSRDataset
+X dtype: float32
+Layers: []
+Raw available: False
+obs columns: ['CellType', 'n_genes', 'n_genes_by_counts', 'total_counts', 'total_counts_mt', 'pct_counts_mt', 'GFP_Status']
+var columns: ['gene_ids', 'n_cells', 'mt', 'n_cells_by_counts', 'mean_counts', 'pct_dropout_by_counts', 'total_counts']
+uns keys: ['log1p']
+obs[n_genes]: {'dtype': 'int64', 'non_null': 32559, 'min': 201.0, 'median': 645.0, 'max': 3468.0}
+obs[total_counts]: {'dtype': 'float32', 'non_null': 32559, 'min': 227.0, 'median': 1238.0, 'max': 9998.0}
+obs[n_genes_by_counts]: {'dtype': 'int32', 'non_null': 32559, 'min': 201.0, 'median': 645.0, 'max': 3466.0}
+First 10 obs_names: ['muc9265_GAAGCCCTTCCT', 'muc9265_TATAATTCCCCC', 'muc9265_GTCTCGAGGTCC', 'muc9265_ATTCGCATTGTT', 'muc9265_TTTTCCCCTCCC', 'muc9265_GAAGAGGTGGCT', 'muc9265_TGAGAAGATGGA', 'muc9265_CCCTTATACATC', 'muc9265_AAAGGACGACAT', 'muc9265_GCCGGTCGACAC']
+First 20 var_names: ['0610005C13Rik', '0610007N19Rik', '0610007P14Rik', '0610008F07Rik', '0610009B14Rik', '0610009B22Rik', '0610009D07Rik', '0610009E02Rik', '0610009L18Rik', '0610009O20Rik', '0610010F05Rik', '0610010K14Rik', '0610011F06Rik', '0610025J13Rik', '0610030E20Rik', '0610031J06Rik', '0610037L13Rik', '0610039K10Rik', '0610040B10Rik', '0610040J01Rik']
+ERROR: TypeError: float() argument must be a string or a real number, not '_CSRDataset'
+
+================================================================================
+FILE: /mnt/e/Projection/scRNAseq-egfp-krt8-adi/data/processed/adata_tulane_normalized_labeled.h5ad
+
+Shape: (32559, 18952)
+X type: _CSRDataset
+X dtype: float32
+Layers: []
+Raw available: False
+obs columns: ['CellType', 'n_genes', 'n_genes_by_counts', 'total_counts', 'total_counts_mt', 'pct_counts_mt', 'GFP_Status', 'Krt8+ADI-like']
+var columns: ['gene_ids', 'n_cells', 'mt', 'n_cells_by_counts', 'mean_counts', 'pct_dropout_by_counts', 'total_counts']
+uns keys: ['log1p']
+obs[n_genes]: {'dtype': 'int64', 'non_null': 32559, 'min': 201.0, 'median': 645.0, 'max': 3468.0}
+obs[total_counts]: {'dtype': 'float32', 'non_null': 32559, 'min': 227.0, 'median': 1238.0, 'max': 9998.0}
+obs[n_genes_by_counts]: {'dtype': 'int32', 'non_null': 32559, 'min': 201.0, 'median': 645.0, 'max': 3466.0}
+First 10 obs_names: ['muc9265_GAAGCCCTTCCT', 'muc9265_TATAATTCCCCC', 'muc9265_GTCTCGAGGTCC', 'muc9265_ATTCGCATTGTT', 'muc9265_TTTTCCCCTCCC', 'muc9265_GAAGAGGTGGCT', 'muc9265_TGAGAAGATGGA', 'muc9265_CCCTTATACATC', 'muc9265_AAAGGACGACAT', 'muc9265_GCCGGTCGACAC']
+First 20 var_names: ['0610005C13Rik', '0610007N19Rik', '0610007P14Rik', '0610008F07Rik', '0610009B14Rik', '0610009B22Rik', '0610009D07Rik', '0610009E02Rik', '0610009L18Rik', '0610009O20Rik', '0610010F05Rik', '0610010K14Rik', '0610011F06Rik', '0610025J13Rik', '0610030E20Rik', '0610031J06Rik', '0610037L13Rik', '0610039K10Rik', '0610040B10Rik', '0610040J01Rik']
+ERROR: TypeError: float() argument must be a string or a real number, not '_CSRDataset'
+
+================================================================================
+FILE: /mnt/e/Projection/scRNAseq-egfp-krt8-adi/outputs/umap_leiden_res017/20261206_044726/adata_with_leiden_res017_20261206_044726.h5ad
+
+Shape: (32559, 18952)
+X type: _CSRDataset
+X dtype: float32
+Layers: []
+Raw available: False
+obs columns: ['CellType', 'n_genes', 'n_genes_by_counts', 'total_counts', 'total_counts_mt', 'pct_counts_mt', 'GFP_Status', 'Krt8+ADI-like', 'Krt8ADI_highlight', 'leiden', 'EGFP_highlight', 'score__AT1', 'score__AT2', 'score__Krt8_ADI', 'score__Basal', 'score__Club', 'score__Ciliated', 'score__Prolif', 'score__Fibro', 'score__Endoth', 'score__Macro', 'score__Neutro', 'score__T_cells', 'score__B_cells', 'score__NK', 'score__DC', 'celltype']
+var columns: ['gene_ids', 'n_cells', 'mt', 'n_cells_by_counts', 'mean_counts', 'pct_dropout_by_counts', 'total_counts']
+uns keys: ['EGFP_highlight_colors', 'Krt8ADI_highlight_colors', 'cluster_celltype_map', 'leiden', 'leiden_colors', 'log1p', 'marker_scores_columns', 'neighbors', 'pca', 'umap']
+obs[n_genes]: {'dtype': 'int64', 'non_null': 32559, 'min': 201.0, 'median': 645.0, 'max': 3468.0}
+obs[total_counts]: {'dtype': 'float32', 'non_null': 32559, 'min': 227.0, 'median': 1238.0, 'max': 9998.0}
+obs[n_genes_by_counts]: {'dtype': 'int32', 'non_null': 32559, 'min': 201.0, 'median': 645.0, 'max': 3466.0}
+First 10 obs_names: ['muc9265_GAAGCCCTTCCT', 'muc9265_TATAATTCCCCC', 'muc9265_GTCTCGAGGTCC', 'muc9265_ATTCGCATTGTT', 'muc9265_TTTTCCCCTCCC', 'muc9265_GAAGAGGTGGCT', 'muc9265_TGAGAAGATGGA', 'muc9265_CCCTTATACATC', 'muc9265_AAAGGACGACAT', 'muc9265_GCCGGTCGACAC']
+First 20 var_names: ['0610005C13Rik', '0610007N19Rik', '0610007P14Rik', '0610008F07Rik', '0610009B14Rik', '0610009B22Rik', '0610009D07Rik', '0610009E02Rik', '0610009L18Rik', '0610009O20Rik', '0610010F05Rik', '0610010K14Rik', '0610011F06Rik', '0610025J13Rik', '0610030E20Rik', '0610031J06Rik', '0610037L13Rik', '0610039K10Rik', '0610040B10Rik', '0610040J01Rik']
+ERROR: TypeError: float() argument must be a string or a real number, not '_CSRDataset'

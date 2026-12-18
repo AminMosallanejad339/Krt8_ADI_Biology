@@ -1,0 +1,7 @@
+criterion,flagged_cells
+low_counts_300,0
+low_counts_500,12
+low_genes_250,0
+low_genes_300,2
+high_mito_5,13
+high_mito_10,0

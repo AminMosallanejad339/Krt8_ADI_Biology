@@ -1,0 +1,159 @@
+GSE311198 10X STRUCTURE AUDIT
+=================================================================
+File: /mnt/e/Projection/Krt8-ADI-Biology/data/raw/GSE311198/extracted/GSM9320915_filtered_feature_bc_matrix.h5
+Size: 33,555,920 bytes
+SHA256: 62699817f0a60058e5c0afaa040a2b9d4da1a163fcfce7589a967161f398a285
+
+HDF5 STRUCTURE:
+GROUP matrix
+DATASET matrix/barcodes: shape=(11846,), dtype=|S26
+DATASET matrix/data: shape=(25093004,), dtype=int32
+GROUP matrix/features
+DATASET matrix/features/_all_tag_keys: shape=(1,), dtype=|S6
+DATASET matrix/features/feature_type: shape=(19071,), dtype=|S15
+DATASET matrix/features/genome: shape=(19071,), dtype=|S6
+DATASET matrix/features/id: shape=(19071,), dtype=|S18
+DATASET matrix/features/name: shape=(19071,), dtype=|S18
+GROUP matrix/features/target_sets
+DATASET matrix/features/target_sets/Chromium Mouse Transcriptome Probe Set v1.1.1: shape=(19071,), dtype=|S5
+DATASET matrix/indices: shape=(25093004,), dtype=int64
+DATASET matrix/indptr: shape=(11847,), dtype=int64
+DATASET matrix/shape: shape=(2,), dtype=int32
+
+MATRIX ATTRIBUTES:
+{}
+
+FEATURE ATTRIBUTES:
+{}
+_all_tag_keys: n=1, first_values=[b'genome']
+feature_type: n=19071, first_values=[b'Gene Expression' b'Gene Expression' b'Gene Expression'
+ b'Gene Expression' b'Gene Expression' b'Gene Expression'
+ b'Gene Expression' b'Gene Expression' b'Gene Expression'
+ b'Gene Expression']
+genome: n=19071, first_values=[b'GRCm39' b'GRCm39' b'GRCm39' b'GRCm39' b'GRCm39' b'GRCm39' b'GRCm39'
+ b'GRCm39' b'GRCm39' b'GRCm39']
+id: n=19071, first_values=[b'ENSMUSG00000000001' b'ENSMUSG00000000003' b'ENSMUSG00000000028'
+ b'ENSMUSG00000000037' b'ENSMUSG00000000049' b'ENSMUSG00000000056'
+ b'ENSMUSG00000000058' b'ENSMUSG00000000078' b'ENSMUSG00000000085'
+ b'ENSMUSG00000000088']
+name: n=19071, first_values=[b'Gnai3' b'Pbsn' b'Cdc45' b'Scml2' b'Apoh' b'Narf' b'Cav2' b'Klf6'
+ b'Scmh1' b'Cox5a']
+
+SCANPY 10X READER:
+AnnData shape: (11846, 19071)
+X type: csr_matrix
+X dtype: float32
+Nonzero entries: 25093004
+Obs columns: []
+Var columns: ['gene_ids', 'feature_types', 'genome']
+
+FEATURE TYPE COUNTS:
+Gene Expression: 19071
+
+GENE/FEATURE AVAILABILITY:
+Sprr1a: FOUND
+Krt8: FOUND
+Krt18: FOUND
+Krt19: FOUND
+Cldn4: FOUND
+Ager: FOUND
+Pdpn: FOUND
+Hopx: FOUND
+Aqp5: FOUND
+Cav1: FOUND
+Isg15: FOUND
+Ifit1: FOUND
+Ifit3: FOUND
+Mx2: not found
+Stat1: FOUND
+Irf7: FOUND
+Ctgf: not found
+Itgb6: FOUND
+Areg: FOUND
+Hbegf: FOUND
+Edn1: FOUND
+Lgals3: FOUND
+Mmp7: FOUND
+Serpine1: FOUND
+Timp1: FOUND
+Fn1: FOUND
+Cthrc1: FOUND
+Il11: FOUND
+Il11ra1: not found
+EGFP: FOUND
+Egfp: not found
+GFP: not found
+
+FIRST 30 BARCODE NAMES:
+AAACAAGCAACAAGTTACTTTAGG-1
+AAACAAGCAACTGTTCACTTTAGG-1
+AAACAAGCAAGTCGCGACTTTAGG-1
+AAACAAGCAATCAAACACTTTAGG-1
+AAACAAGCACAATCGAACTTTAGG-1
+AAACAAGCATCGAACAACTTTAGG-1
+AAACCAATCACCAGGAACTTTAGG-1
+AAACCAATCCAACAGGACTTTAGG-1
+AAACCAATCGCTCAGTACTTTAGG-1
+AAACCAATCGGCTAAGACTTTAGG-1
+AAACCAATCGTTGCACACTTTAGG-1
+AAACCAGGTAACCTTAACTTTAGG-1
+AAACCAGGTAGCTTTAACTTTAGG-1
+AAACCAGGTATTTCGAACTTTAGG-1
+AAACCAGGTCGAAGCGACTTTAGG-1
+AAACCAGGTCTCAGCAACTTTAGG-1
+AAACCAGGTGCTCATGACTTTAGG-1
+AAACCAGGTGCTCCTTACTTTAGG-1
+AAACCAGGTGCTTCGAACTTTAGG-1
+AAACCAGGTGTTTGTAACTTTAGG-1
+AAACCAGGTTGCGAAAACTTTAGG-1
+AAACCAGGTTTGTTGAACTTTAGG-1
+AAACCGGTCCGGCTCAACTTTAGG-1
+AAACGGGCAACGTTAGACTTTAGG-1
+AAACGGGCAATAAGGAACTTTAGG-1
+AAACGGGCAATCGTGAACTTTAGG-1
+AAACGGGCAATGAATCACTTTAGG-1
+AAACGGGCAATTCGGAACTTTAGG-1
+AAACGGGCAGCTCGCTACTTTAGG-1
+AAACGGGCAGGCTTAAACTTTAGG-1
+
+FIRST 30 FEATURE NAMES:
+Gnai3
+Pbsn
+Cdc45
+Scml2
+Apoh
+Narf
+Cav2
+Klf6
+Scmh1
+Cox5a
+Tbx2
+Tbx4
+Zfy2
+Ngfr
+Wnt3
+Wnt9a
+Fer
+Xpo6
+Tfe3
+Axin2
+Brat1
+Gna12
+Slc22a18
+Itgb2l
+Igsf5
+Pih1d2
+Dlat
+Sdhd
+Fgf23
+Fgf6
+
+OBSERVATION METADATA:
+The 10x filtered matrix normally stores barcodes, not animal-level metadata.
+Absence of sample annotations here does not prove they do not exist elsewhere.
+
+LIMITATIONS:
+- No normalization or filtering performed.
+- No biological replicate inference performed.
+- No EGFP-positive/negative grouping assumed.
+- No integration with GSE141259 performed.

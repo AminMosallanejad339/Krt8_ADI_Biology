@@ -1,0 +1,32 @@
+sample_id,time_point,n_adi_cells,small_ADI_sample_lt20
+D2-E1,day 2,32,False
+D2-E2,day 2,48,False
+D3-E1,day 3,84,False
+D3-E2,day 3,59,False
+D4-E1,day 4,133,False
+D4-E2,day 4,84,False
+D5-E1,day 5,134,False
+D5-E2,day 5,85,False
+D6-E1,day 6,78,False
+D7-E1,day 7,124,False
+D7-E2,day 7,64,False
+D8-E1,day 8,87,False
+D8-E2,day 8,105,False
+D9-E1,day 9,134,False
+D9-E2,day 9,99,False
+D10-E1,day 10,84,False
+D10-E2,day 10,74,False
+D11-E1,day 11,98,False
+D11-E2,day 11,93,False
+D12-E1,day 12,109,False
+D12-E2,day 12,87,False
+D13-E1,day 13,116,False
+D13-E2,day 13,78,False
+D15-E1,day 15,59,False
+D15-E2,day 15,82,False
+D21-E,day 21,138,False
+D36-E1,day 36,10,True
+D36-E2,day 36,4,True
+D54-E2,day 54,3,True
+NC-E1,d14_PBS,1,True
+NC-E2,d14_PBS,2,True

@@ -1,0 +1,416 @@
+GSE135893 METADATA AUDIT
+======================================================================
+Metadata dimensions: 114396 rows x 14 columns
+Duplicate rows: 0
+
+COLUMN INVENTORY
+----------------------------------------------------------------------
+         column   dtype  missing_n  missing_pct  unique_n
+     Unnamed: 0  object          0          0.0    114396
+     orig.ident  object          0          0.0        43
+     nCount_RNA   int64          0          0.0     23390
+   nFeature_RNA   int64          0          0.0      5256
+      Diagnosis  object          0          0.0         6
+    Sample_Name  object          0          0.0        30
+  Sample_Source  object          0          0.0         3
+         Status  object          0          0.0         2
+     percent.mt float64          0          0.0    108618
+     nCount_SCT   int64          0          0.0      4353
+   nFeature_SCT   int64          0          0.0      3558
+seurat_clusters   int64          0          0.0        35
+     population  object          0          0.0         4
+       celltype  object          0          0.0        31
+
+CANDIDATE METADATA FIELDS
+----------------------------------------------------------------------
+patient_or_subject: NONE FOUND
+diagnosis_or_condition: ['Diagnosis', 'Status']
+sample_or_library: ['orig.ident', 'Sample_Name', 'Sample_Source']
+cell_identity: ['seurat_clusters', 'celltype']
+treatment_or_exposure: NONE FOUND
+tissue: ['Sample_Source']
+
+LOW-CARDINALITY COLUMN VALUE COUNTS
+----------------------------------------------------------------------
+
+[Diagnosis] unique=6, missing=0
+Diagnosis
+IPF            57682
+Control        31644
+NSIP            8638
+cHP             7535
+Sarcoidosis     4891
+ILD             4006
+
+[Sample_Name] unique=30, missing=0
+Sample_Name
+VUILD59    15142
+VUILD60     8463
+VUILD61     8408
+VUHD67      7612
+VUILD58     6785
+TILD015     6402
+VUHD68      5815
+VUILD62     5513
+TILD028     4393
+TILD019     4006
+THD0005     3494
+TILD006     3313
+VUILD65     3190
+TILD030     3082
+VUHD66      2802
+VUILD55     2749
+THD0002     2647
+VUHD65      2552
+THD0001     2218
+VUHD071     2195
+TILD001     2128
+VUILD63     2124
+VUILD57     1809
+TILD010     1584
+VUHD70      1509
+VUILD64     1419
+VUILD53     1116
+VUHD69       800
+VUILD54      750
+VUILD48      376
+
+[Sample_Source] unique=3, missing=0
+Sample_Source
+Vanderbilt    81129
+NTI           24908
+DNA            8359
+
+[Status] unique=2, missing=0
+Status
+Disease    82752
+Control    31644
+
+[seurat_clusters] unique=35, missing=0
+seurat_clusters
+0     11205
+1      9481
+2      8428
+3      7495
+4      6648
+5      6402
+6      5842
+7      5602
+8      5275
+9      5222
+11     4101
+12     4060
+10     4027
+13     3669
+14     3350
+16     2429
+18     2386
+19     2295
+15     2013
+20     1954
+21     1781
+22     1543
+23     1224
+24     1162
+25     1135
+27      896
+17      841
+28      837
+29      766
+30      762
+26      604
+31      507
+34      230
+35      176
+38       48
+
+[population] unique=4, missing=0
+population
+Immune         61393
+Epithelial     37325
+Endothelial    10446
+Mesenchymal     5232
+
+[celltype] unique=31, missing=0
+celltype
+Macrophages                       38928
+Ciliated                          14671
+AT2                                9311
+Endothelial Cells                  9243
+Monocytes                          6765
+T Cells                            6703
+SCGB3A2+                           3220
+MUC5B+                             2433
+NK Cells                           2322
+cDCs                               2132
+Basal                              2058
+Myofibroblasts                     1712
+Proliferating Macrophages          1563
+SCGB3A2+ SCGB1A1+                  1410
+Smooth Muscle Cells                1394
+Differentiating Ciliated           1362
+PLIN2+ Fibroblasts                 1287
+Lymphatic Endothelial Cells        1203
+Transitional AT2                   1160
+B Cells                             997
+AT1                                 771
+Mast Cells                          701
+Plasma Cells                        604
+Proliferating T Cells               490
+KRT5-/KRT17+                        485
+Fibroblasts                         427
+Proliferating Epithelial Cells      341
+Mesothelial Cells                   233
+pDCs                                188
+HAS1 High Fibroblasts               179
+MUC5AC+ High                        103
+
+GEO SOFT GSM RECORDS
+----------------------------------------------------------------------
+GSM record count: 34
+
+GSM4037297 | Lung Biopsy, PF, VUILD48
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL18573
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037298 | Lung Biopsy, PF, VUILD54
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL18573
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037299 | Lung Biopsy, PF, VUILD53
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037300 | Lung Biopsy, PF, VUILD55
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037301 | Lung Biopsy, control, VUHD65
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: control
+  characteristic: tissue: Lung Biopsy
+
+GSM4037302 | Lung Biopsy, control, VUHD66
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: control
+  characteristic: tissue: Lung Biopsy
+
+GSM4037303 | Lung Biopsy, PF, VUILD57
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037304 | Lung Biopsy, PF, VUILD58
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037305 | Lung Biopsy, control, VUHD67
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: control
+  characteristic: tissue: Lung Biopsy
+
+GSM4037306 | Lung Biopsy, control, VUHD68
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: control
+  characteristic: tissue: Lung Biopsy
+
+GSM4037307 | Lung Biopsy, PF, VUILD59-2
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037308 | Lung Biopsy, PF, VUILD59-1
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037309 | Lung Biopsy, control, VUHD69
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL20301
+  characteristic: disease state: control
+  characteristic: tissue: Lung Biopsy
+
+GSM4037310 | Lung Biopsy, PF, VUILD60-2
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037311 | Lung Biopsy, PF, VUILD60-1
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037312 | Lung Biopsy, PF, TILD001
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL20301
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037313 | Lung Biopsy, control, THD0001
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: control
+  characteristic: tissue: Lung Biopsy
+
+GSM4037314 | Lung Biopsy, PF, VUILD61-2
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037315 | Lung Biopsy, PF, VUILD61-1
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037316 | Lung Biopsy, control, VUHD70
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: control
+  characteristic: tissue: Lung Biopsy
+
+GSM4037317 | Lung Biopsy, PF, VUILD62-1
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037318 | Lung Biopsy, PF, VUILD62-2
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037319 | Lung Biopsy, PF, TILD015
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037320 | Lung Biopsy, PF, VUILD63
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037321 | Lung Biopsy, PF, VUILD64
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037322 | Lung Biopsy, PF, VUILD65
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037323 | Lung Biopsy, control, VUHD71
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: control
+  characteristic: tissue: Lung Biopsy
+
+GSM4037324 | Lung Biopsy, control, THD0002
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: control
+  characteristic: tissue: Lung Biopsy
+
+GSM4037325 | Lung Biopsy, control, THD0005
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: control
+  characteristic: tissue: Lung Biopsy
+
+GSM4037326 | Lung Biopsy, PF, TILD006
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037327 | Lung Biopsy, PF, TILD010
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037328 | Lung Biopsy, PF, TILD030
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037329 | Lung Biopsy, PF, TILD028
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+GSM4037330 | Lung Biopsy, PF, TILD019
+  source: Lung Biopsy
+  organism: Homo sapiens
+  platform: GPL24676
+  characteristic: disease state: pulmonary fibrosis (PF)
+  characteristic: tissue: Lung Biopsy
+
+AUDIT LIMITATIONS
+----------------------------------------------------------------------
+- Column names and value distributions are descriptive; they do not prove patient identity.
+- A sample/library identifier is not automatically an independent patient.
+- GEO GSM count is not automatically the biological replicate count.
+- No cells were filtered and no expression analysis was performed.
+- Raw metadata and SOFT files were not modified.

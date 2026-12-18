@@ -1,0 +1,31 @@
+ADI GENE PROGRAM SCORING REPORT
+============================================================
+Input: /mnt/e/Projection/Krt8-ADI-Biology/data/processed/GSE141259_primary_raw.h5ad
+Output: /mnt/e/Projection/Krt8-ADI-Biology/data/processed/GSE141259_ADI_normalized_scored.h5ad
+ADI cells: 2388
+Genes: 24051
+Samples represented: 31
+Normalization: normalize_total(target_sum=10000)
+Transformation: log1p
+Scoring: scanpy.tl.score_genes
+Control genes per score: 50
+Expression bins: 25
+Random seed: 42
+
+Raw counts preserved in layers['counts'].
+Original source AnnData was not modified.
+No cell filtering was performed.
+No inferential statistical tests were performed.
+Sample and time-point summaries are descriptive.
+
+SCORE SUMMARY
+------------------------------------------------------------
+                          program tier                                   score_name  n_genes                                                                                          genes  mean_score  median_score  sd_score
+   AT1_differentiation_associated core    AT1_differentiation_associated_core_score        5                                                                       Ager;Pdpn;Hopx;Aqp5;Cav1    0.064586     -0.058868  0.486321
+   AT1_differentiation_associated full    AT1_differentiation_associated_full_score       10                                         Ager;Pdpn;Hopx;Aqp5;Cav1;Clic5;Emp2;Igfbp2;Rtkn2;Gata6    0.164505      0.095852  0.373938
+                   IFN_associated core                    IFN_associated_core_score        6                                                               Isg15;Ifit1;Ifit3;Mx2;Stat1;Irf7    0.015742     -0.086870  0.308796
+                   IFN_associated full                    IFN_associated_full_score       17 Isg15;Ifit1;Ifit3;Mx2;Stat1;Irf7;Ifit2;Mx1;Oas1a;Oas1g;Rsad2;Usp18;Stat2;Ifitm3;Bst2;Gbp2;Gbp3   -0.017431     -0.081427  0.239702
+Maladaptive_remodeling_associated core Maladaptive_remodeling_associated_core_score        6                                                              Ctgf;Itgb6;Areg;Hbegf;Edn1;Lgals3    0.461676      0.426163  0.557609
+Maladaptive_remodeling_associated full Maladaptive_remodeling_associated_full_score       13                  Ctgf;Itgb6;Areg;Hbegf;Edn1;Lgals3;Mmp7;Serpine1;Timp1;Fn1;Cthrc1;Il11;Il11ra1    0.252396      0.233849  0.284585
+
+OUTPUT VALIDATION: PASSED

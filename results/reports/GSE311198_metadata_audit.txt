@@ -1,0 +1,32 @@
+GSE311198 METADATA AUDIT
+============================================================
+SOFT GSM records: 1
+Series Matrix sample accession lines: 1
+
+GSM ACCESSIONS:
+GSM9320915
+
+SAMPLE DETAILS:
+
+GSM: GSM9320915
+Title: Bleo_2W_WholeLung_1 (biological replicate 1)
+Source: Lung
+Characteristics:
+  - tissue: Lung
+  - cell type: Whole lung single-cell suspension
+  - genotype: Wild type
+  - treatment: Bleomycin for 2 weeks, AAV-Sprr1a-sesR-EGFP infection
+Relations:
+  - BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN53380801
+  - SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX31216095
+Supplementary files:
+
+FILE CHECKSUMS:
+SOFT SHA256: b610b78dd3ab004f6edaee832e309f066547dba20e92b3c666edff68e0fdea0e
+Matrix SHA256: 39c78b9850c50ddbd60a7d3681cf0833c8e92a474e4bafe8bd77c77c96503188
+
+IMPORTANT:
+- GEO record counts are metadata records, not automatically biological replicates.
+- A single GSM does not establish how many biological samples were multiplexed.
+- Inspect sample barcodes and EGFP status in the processed H5 before analysis.
+- No expression data were downloaded or modified in this step.

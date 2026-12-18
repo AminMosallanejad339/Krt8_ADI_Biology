@@ -1,0 +1,48 @@
+CANDIDATE GENE PROGRAM AVAILABILITY AUDIT
+=================================================================
+
+AnnData shape: 32559 x 24051
+Expression source: layers['counts']
+Expression scale: raw integer counts
+No normalization or filtering performed.
+
+PROGRAM GENE INVENTORY
+
+AT1_differentiation_associated
+-------------------------------------------------------
+core: 5/5 present
+Present: Ager, Pdpn, Hopx, Aqp5, Cav1
+Missing: None
+extended: 5/5 present
+Present: Clic5, Emp2, Igfbp2, Rtkn2, Gata6
+Missing: None
+
+IFN_associated
+-------------------------------------------------------
+core: 6/6 present
+Present: Isg15, Ifit1, Ifit3, Mx2, Stat1, Irf7
+Missing: None
+extended: 11/11 present
+Present: Ifit2, Mx1, Oas1a, Oas1g, Rsad2, Usp18, Stat2, Ifitm3, Bst2, Gbp2, Gbp3
+Missing: None
+
+Maladaptive_remodeling_associated
+-------------------------------------------------------
+core: 6/6 present
+Present: Ctgf, Itgb6, Areg, Hbegf, Edn1, Lgals3
+Missing: None
+extended: 7/7 present
+Present: Mmp7, Serpine1, Timp1, Fn1, Cthrc1, Il11, Il11ra1
+Missing: None
+
+IMPORTANT INTERPRETATION
+-------------------------------------------------------
+Detection percentages and mean raw counts are descriptive.
+Mean raw counts are affected by sequencing depth.
+No normalized expression, module scores, or statistical tests
+were calculated in this audit.
+
+ADI identity genes were excluded from the three candidate
+programs to avoid circularity with the cell annotation.
+
+Detailed CSV: /mnt/e/Projection/Krt8-ADI-Biology/results/tables/gene_program_audit/candidate_gene_availability.csv

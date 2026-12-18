@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+.env/
+
+# Raw and processed data
+data/raw/
+data/processed/
+*.h5ad
+*.h5
+*.mtx
+*.mtx.gz
+*.fastq
+*.fastq.gz
+
+# Temporary and system files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Keep selected result files versionable.
