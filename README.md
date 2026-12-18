@@ -195,9 +195,9 @@ These are descriptive sample-level associations, not inferential tests. Uneven c
 
 ### GSE311198: supporting reporter-related evidence
 
-EGFP was detected in **369 of 11,846 cells (3.11%)**. Sprr1a was detected in 30 cells and Krt8 in 794 cells; only **seven cells** were both EGFP-positive and Sprr1a-positive. The median library size was **12,852** in EGFP-positive cells versus **2,224** in EGFP-negative cells. A depth-matched descriptive subsampling analysis was performed using 2,000 cells per group, 20 repetitions, and seed 42026.
+EGFP was detected in **369 of 11,846 cells (3.11%)**. Sprr1a was detected in 30 cells and Krt8 in 794 cells; only **seven cells** were both EGFP-positive and Sprr1a-positive. The median library size was **12,852** in EGFP-positive cells versus **2,224** in EGFP-negative cells, indicating a substantial sequencing-depth imbalance. A depth-matched descriptive subsampling analysis was performed using 2,000 cells per group, 20 repetitions, and seed 42026; detailed replicate-level subsampling results are not summarized here and are not used to support a validation claim.
 
-Given only seven double-positive cells, GSE311198 cannot be used to validate the Sprr1a-reporter relationship to the ADI compartment; it is reported only as a technical observation about reporter detection and depth.
+Given only seven double-positive cells, GSE311198 **cannot validate the Sprr1a-reporter relationship to the ADI compartment**. It is retained only as a technical observation about reporter detection and sequencing depth, not as evidence that the reporter captures the full ADI compartment or as an independent biological validation cohort.
 
 ### GSE135893: human IPF contextual analysis
 
