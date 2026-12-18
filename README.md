@@ -70,37 +70,44 @@ ADI identity-associated genes (`Krt8`, `Krt18`, `Krt19`, `Cldn4`, and `Sprr1a`) 
 
 ## Selected results and figures
 
-The figures below are the actual PNG outputs committed in this repository. Captions describe what is plotted and avoid assigning causal or cell-fate meaning to correlations.
+The five redesigned figures below are generated from the analysis outputs in this repository; they are not illustrative or simulated data. The primary cell-level score table contains 2,388 Krt8+ ADI cells, and the sample-level score table contains 31 sample summaries. Figure links below point to the PNG files committed under `results/figures/`.
 
-### 1. Cell-level co-organization of core programs
+The principal source tables for these figures are:
 
-This figure uses hexbin density plots to show the pairwise distribution of AT1, interferon, and remodeling core scores across individual ADI cells. The plots illustrate substantial cell-level dispersion rather than sharply separated or mutually exclusive program states. Cell-level patterns are descriptive and are not independent biological replicates.
+- `results/tables/gene_program_scores/adi_cell_program_scores.csv` — cell-level core and extended scores, sample identifiers, and time-point metadata.
+- `results/tables/gene_program_scores/adi_program_scores_by_sample.csv` — sample-level means, medians, and ADI cell counts.
+- `results/tables/gene_program_score_robustness/cell_score_correlations_pooled.csv` — pooled-cell and within-sample-centered score correlations.
+- `results/tables/temporal_pattern_analysis/exploratory_time_associations.csv` — descriptive sample-level associations with numeric injury time.
 
-![Cell-level co-organization of core programs](results/figures/gene_program_analysis/02_cell_program_correlations.png)
+### 1. Cell-level distributions of transcriptional program scores
 
-### 2. Core-program correlations: pooled cells and within-sample-centered cells
+The six panels show the distributions of the three predefined core and extended gene-program scores across the 2,388 cells in the conservative primary Krt8+ ADI annotation. These plots describe cell-to-cell variation within the annotated compartment. Individual cells are not independent biological replicates, and the distributions should not be interpreted as population-level inferential evidence.
 
-The heatmaps compare Spearman correlations calculated from pooled cells with correlations after within-sample centering. The pooled-cell off-diagonal correlations are weak (approximately 0.08 for AT1–IFN, 0.07 for AT1–remodeling, and −0.03 for IFN–remodeling). The within-sample-centered values are also close to zero (approximately 0.06, 0.08, and 0.02, respectively).
+![Cell-level distributions of core and extended ADI program scores](results/figures/01_cell_score_distributions_redesigned.png)
 
-These results do not support strong cell-level co-variation among the three core scores in this analysis. Correlation is not evidence of a direct biological interaction.
+### 2. Pairwise relationships among core program scores
 
-![Core program correlation comparison](results/figures/gene_program_analysis/03_program_correlation_heatmaps.png)
+Hexbin density plots show pairwise relationships among AT1 differentiation-associated, interferon-associated, and maladaptive remodeling-associated core scores across individual ADI cells. The pooled-cell Spearman correlations are weak (AT1–IFN: 0.081; AT1–remodeling: 0.074; IFN–remodeling: −0.026). The density plots make the broad cell-level score distributions visible; they do not establish direct biological interactions or independent replicate-level associations.
 
-### 3. Sample-level temporal distribution of program scores
+![Pairwise cell-level relationships among core program scores](results/figures/02_cell_program_correlations_redesigned.png)
 
-Each point represents a sample-level median score at an injury time point. Core and extended (full) signatures are shown separately. The labels include sample identifiers and, where available in the plot, the number of ADI cells contributing to the sample summary.
+### 3. Pooled-cell and within-sample-centered correlation heatmaps
 
-The figure shows marked between-sample variation. Later time points include samples with relatively few ADI cells, so apparent temporal patterns should be interpreted cautiously.
+The heatmaps compare Spearman correlations calculated across pooled cells with correlations calculated after centering scores within each sample. The off-diagonal pooled-cell correlations are close to zero (approximately 0.08 for AT1–IFN, 0.07 for AT1–remodeling, and −0.03 for IFN–remodeling). The corresponding within-sample-centered correlations are also weak (approximately 0.06, 0.08, and 0.02, respectively). This consistency indicates that strong cell-level co-variation among these three core scores is not evident in this analysis. Correlation does not imply a direct biological interaction.
 
-![Sample-level temporal distribution of ADI gene-program scores](results/figures/gene_program_analysis/04_temporal_sample_score_patterns.png)
+![Pooled and within-sample-centered core program correlation heatmaps](results/figures/03_program_correlation_heatmaps_redesigned.png)
 
-### 4. Temporal patterns with ADI cell-count eligibility indicated
+### 4. Sample-level temporal patterns of core program scores
 
-This complementary view plots injury time numerically and distinguishes sample summaries with at least 20 ADI cells from those with fewer than 20. Core and extended scores are also distinguished. The cell-count symbols make the uneven support across samples and time points visible.
+Each point represents a sample-level median core score plotted against numeric injury time. Point size represents the number of ADI cells contributing to that sample summary; open markers identify samples with fewer than 20 ADI cells. PBS/control samples are excluded from the numeric injury-time analysis. The temporal analysis includes 29 samples with numeric injury times across 16 time points; the subset with at least 20 ADI cells contains 26 samples. The plotted associations are descriptive, not inferential. Unequal sample representation and low ADI cell counts in some later samples limit temporal interpretation.
 
-The threshold is a descriptive reliability flag, not a biological cutoff and not a substitute for confirmed biological replication.
+![Sample-level temporal patterns of core ADI program scores](results/figures/04_temporal_sample_score_patterns_redesigned.png)
 
-![Descriptive temporal patterns in ADI gene-program scores](results/figures/temporal_pattern_analysis/01_sample_temporal_patterns.png)
+### 5. Comparison of sample-level median and mean summaries across injury time
+
+This figure compares two ways of summarizing the sample-level data by injury day: the median of sample-level medians and the mean of sample-level means. Each biological sample contributes one sample summary to the corresponding day-level aggregation; cells are not pooled across samples for this comparison. The two summaries are descriptive and can differ when sample distributions are skewed or when between-sample variability is substantial. The number of contributing samples at each time point should be considered when interpreting the plotted patterns.
+
+![Comparison of sample-level median and mean program-score summaries](results/figures/05_mean_median_comparison_redesigned.png)
 
 ## Analytical workflow
 
