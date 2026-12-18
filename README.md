@@ -1,4 +1,4 @@
-# Biology of Krt8⁺ Alveolar Differentiation Intermediate States Following Lung Injury
+# Molecular Program Characterization of Krt8⁺ Alveolar Differentiation Intermediate Cells During Lung Injury and Repair
 
 **Organization and Temporal Dynamics of AT1 Differentiation-Associated, Interferon-Associated, and Maladaptive Remodeling-Associated Transcriptional Programs**
 
